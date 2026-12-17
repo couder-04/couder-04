@@ -2,18 +2,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1150" height="640" viewBox="0 0 1150 640" font-family="Consolas, 'Courier New', monospace">
   <style>
     .bg     { fill: #0d1117; }
-    .border { fill: none; stroke: #2a3040; stroke-width: 1; }
-    .rule   { stroke: #2a3040; stroke-width: 1; }
-    .art    { fill: #8B7CFF; font-size: 10px; }
-    .head   { fill: #28E0C3; font-weight: 700; font-size: 15px; }
-    .key    { fill: #9d90ff; font-size: 14px; }
-    .sep    { fill: #4a4f66; font-size: 14px; }
-    .val    { fill: #e6e8f0; font-size: 14px; }
-    .section{ fill: #c4c8dd; font-size: 14px; font-weight: 700; }
+    .border { fill: none; stroke: #21262d; stroke-width: 1.2; }
+    .rule   { stroke: #21262d; stroke-width: 1; }
+    .art    { fill: #8b949e; font-size: 10px; }
+    .head   { fill: #e6edf3; font-weight: 700; font-size: 15px; }
+    .key    { fill: #79c0ff; font-size: 13.5px; }
+    .sep    { fill: #30363d; font-size: 13.5px; }
+    .val    { fill: #c9d1d9; font-size: 13.5px; }
+    .section{ fill: #8b949e; font-size: 13px; font-weight: 600; }
   </style>
 
-  <rect width="1150" height="640" rx="18" class="bg"/>
-  <rect x="1" y="1" width="1148" height="638" rx="17" class="border"/>
+  <rect width="1150" height="640" rx="12" class="bg"/>
+  <rect x="0.6" y="0.6" width="1148.8" height="638.8" rx="11.4" class="border"/>
 
   <!-- ASCII emblem, left column -->
   <text x="60" y="55" class="art" font-size="10" xml:space="preserve">
@@ -59,71 +59,71 @@
 
   <!-- right info panel -->
   <g>
-    <text x="500" y="46" class="head">couder-04@parthtomar</text>
+    <text x="500" y="46" class="head">parth@couder-04</text>
     <line x1="500" y1="58" x2="1090" y2="58" class="rule"/>
 
-    <text x="500" y="84" font-size="14">
-      <tspan class="key">OS</tspan><tspan class="sep">: ..................... </tspan><tspan class="val" id="os_data">macOS / Linux</tspan>
+    <text x="500" y="84" font-size="13.5">
+      <tspan class="key">OS</tspan><tspan class="sep">: ..................... </tspan><tspan class="val" id="os_data">macOS, Linux</tspan>
     </text>
-    <text x="500" y="108" font-size="14">
+    <text x="500" y="108" font-size="13.5">
       <tspan class="key">Uptime</tspan><tspan class="sep">: ................. </tspan><tspan id="uptime_data" class="val">20 years, 0 months, 13 days</tspan><tspan id="uptime_data_dots" class="sep"></tspan>
     </text>
-    <text x="500" y="132" font-size="14">
-      <tspan class="key">Host</tspan><tspan class="sep">: ................... </tspan><tspan class="val" id="host_data">Indian Institute of Technology, Patna</tspan>
+    <text x="500" y="132" font-size="13.5">
+      <tspan class="key">Host</tspan><tspan class="sep">: ................... </tspan><tspan class="val" id="host_data">IIT Patna (B.Tech CSE)</tspan>
     </text>
-    <text x="500" y="156" font-size="14">
-      <tspan class="key">Role</tspan><tspan class="sep">: ................... </tspan><tspan class="val" id="role_data">Deep Learning, CV &amp; Systems Builder</tspan>
+    <text x="500" y="156" font-size="13.5">
+      <tspan class="key">Focus</tspan><tspan class="sep">: .................. </tspan><tspan class="val" id="role_data">Deep Learning, Computer Vision &amp; Systems</tspan>
     </text>
-    <text x="500" y="180" font-size="14">
-      <tspan class="key">IDE</tspan><tspan class="sep">: .................... </tspan><tspan class="val" id="ide_data">Cursor, VS Code, Jupyter, Vim</tspan>
-    </text>
-
-    <text x="500" y="212" font-size="14">
-      <tspan class="key">Languages.Core</tspan><tspan class="sep">: ......... </tspan><tspan class="val">Python, C++17, TypeScript, SQL</tspan>
-    </text>
-    <text x="500" y="236" font-size="14">
-      <tspan class="key">Stack.Neural</tspan><tspan class="sep">: ........... </tspan><tspan class="val">PyTorch, NumPy, YOLO, OpenCV, ViT</tspan>
-    </text>
-    <text x="500" y="260" font-size="14">
-      <tspan class="key">Stack.Infra</tspan><tspan class="sep">: ............ </tspan><tspan class="val">FastAPI, ClickHouse, PostGIS, Docker</tspan>
-    </text>
-    <text x="500" y="284" font-size="14">
-      <tspan class="key">Stack.Web_Sim</tspan><tspan class="sep">: .......... </tspan><tspan class="val">Next.js, React, SUMO, SQLite FTS5</tspan>
+    <text x="500" y="180" font-size="13.5">
+      <tspan class="key">Editor</tspan><tspan class="sep">: ................. </tspan><tspan class="val" id="ide_data">VS Code, Cursor, Vim, Jupyter</tspan>
     </text>
 
-    <text x="500" y="316" font-size="14">
-      <tspan class="key">Hobbies.Software</tspan><tspan class="sep">: ....... </tspan><tspan class="val">Training Neural Nets, Systems &amp; CP</tspan>
+    <text x="500" y="212" font-size="13.5">
+      <tspan class="key">Languages</tspan><tspan class="sep">: .............. </tspan><tspan class="val">Python, C++17, TypeScript, SQL</tspan>
     </text>
-    <text x="500" y="340" font-size="14">
-      <tspan class="key">Focus</tspan><tspan class="sep">: .................. </tspan><tspan class="val">DL Runtimes, Urban Vision &amp; VLM Evals</tspan>
+    <text x="500" y="236" font-size="13.5">
+      <tspan class="key">ML &amp; Vision</tspan><tspan class="sep">: ............ </tspan><tspan class="val">PyTorch, NumPy, OpenCV, YOLO, ViT</tspan>
+    </text>
+    <text x="500" y="260" font-size="13.5">
+      <tspan class="key">Backend &amp; Data</tspan><tspan class="sep">: ......... </tspan><tspan class="val">FastAPI, ClickHouse, PostGIS, Docker</tspan>
+    </text>
+    <text x="500" y="284" font-size="13.5">
+      <tspan class="key">Web &amp; Simulation</tspan><tspan class="sep">: ....... </tspan><tspan class="val">Next.js, React, SUMO, SQLite FTS5</tspan>
     </text>
 
-    <text x="500" y="372" class="section">- Contact</text>
-    <line x1="500" y1="378" x2="1090" y2="378" class="rule"/>
-    <text x="500" y="400" font-size="14">
-      <tspan class="key">GitHub</tspan><tspan class="sep">: ................. </tspan><tspan class="val">couder-04</tspan>
+    <text x="500" y="316" font-size="13.5">
+      <tspan class="key">Systems</tspan><tspan class="sep">: ................ </tspan><tspan class="val">Custom Tensor Runtimes, ISA Emulators</tspan>
     </text>
-    <text x="500" y="424" font-size="14">
+    <text x="500" y="340" font-size="13.5">
+      <tspan class="key">Location</tspan><tspan class="sep">: ............... </tspan><tspan class="val">New Delhi, India</tspan>
+    </text>
+
+    <text x="500" y="372" class="section">Contact &amp; Links</text>
+    <line x1="500" y1="380" x2="1090" y2="380" class="rule"/>
+    <text x="500" y="402" font-size="13.5">
+      <tspan class="key">GitHub</tspan><tspan class="sep">: ................. </tspan><tspan class="val">github.com/couder-04</tspan>
+    </text>
+    <text x="500" y="426" font-size="13.5">
       <tspan class="key">LinkedIn</tspan><tspan class="sep">: ............... </tspan><tspan class="val">Parth Tomar</tspan>
     </text>
-    <text x="500" y="448" font-size="14">
+    <text x="500" y="450" font-size="13.5">
       <tspan class="key">Codeforces</tspan><tspan class="sep">: ............. </tspan><tspan class="val">couder</tspan>
     </text>
-    <text x="500" y="472" font-size="14">
-      <tspan class="key">Portfolio</tspan><tspan class="sep">: .............. </tspan><a xlink:href="https://drive.google.com/file/d/1EAxZwJcYS9PG6kvQZGWMSFdkmAH7ED21/view?usp=share_link" target="_blank"><tspan class="val" id="portfolio_data" text-decoration="underline">View Portfolio</tspan></a>
+    <text x="500" y="474" font-size="13.5">
+      <tspan class="key">Resume</tspan><tspan class="sep">: ................. </tspan><a xlink:href="https://drive.google.com/file/d/1MuhtE_xj91girpND1E-4irTtFCXWe4mS/view?usp=share_link" target="_blank"><tspan class="val" id="portfolio_data" fill="#58a6ff" text-decoration="underline">Parth_Tomar_Resume.pdf</tspan></a>
     </text>
 
-    <text x="500" y="504" class="section">- GitHub Stats</text>
-    <line x1="500" y1="510" x2="1090" y2="510" class="rule"/>
+    <text x="500" y="506" class="section">GitHub Activity</text>
+    <line x1="500" y1="514" x2="1090" y2="514" class="rule"/>
 
-    <text x="500" y="532" font-size="14">
-      <tspan class="key">Repos</tspan><tspan class="sep">: .... </tspan><tspan id="repo_data" class="val">31</tspan><tspan class="sep"> {Contributed: </tspan><tspan id="contrib_data" class="val">31</tspan><tspan class="sep">}</tspan><tspan id="contrib_data_dots" class="sep"></tspan><tspan class="sep">  |  </tspan><tspan class="key">Stars</tspan><tspan class="sep">: ....... </tspan><tspan id="star_data" class="val">21</tspan>
+    <text x="500" y="536" font-size="13.5">
+      <tspan class="key">Repos</tspan><tspan class="sep">: .... </tspan><tspan id="repo_data" class="val">35</tspan><tspan class="sep"> {Contributed: </tspan><tspan id="contrib_data" class="val">35</tspan><tspan class="sep">}</tspan><tspan id="contrib_data_dots" class="sep"></tspan><tspan class="sep">  |  </tspan><tspan class="key">Stars</tspan><tspan class="sep">: ....... </tspan><tspan id="star_data" class="val">21</tspan>
     </text>
-    <text x="500" y="556" font-size="14">
+    <text x="500" y="560" font-size="13.5">
       <tspan class="key">Commits</tspan><tspan class="sep">: .............. </tspan><tspan id="commit_data" class="val">336</tspan><tspan class="sep">  |  </tspan><tspan class="key">Followers</tspan><tspan class="sep">: ....... </tspan><tspan id="follower_data" class="val">24</tspan>
     </text>
-    <text x="500" y="588" font-size="14">
-      <tspan class="key">Lines of Code on GitHub</tspan><tspan class="sep">: </tspan><tspan id="loc_data" class="val">1,135,404</tspan><tspan class="sep"> ( </tspan><tspan id="loc_add" class="val" fill="#28E0C3">2,144,981</tspan><tspan class="sep">, </tspan><tspan id="loc_del" class="val" fill="#ff6b6b">1,009,577</tspan><tspan class="sep"> )</tspan>
+    <text x="500" y="590" font-size="13.5">
+      <tspan class="key">Lines of Code</tspan><tspan class="sep">: .......... </tspan><tspan id="loc_data" class="val">1,135,404</tspan><tspan class="sep"> ( +</tspan><tspan id="loc_add" class="val" fill="#3fb950">2,144,981</tspan><tspan class="sep"> / -</tspan><tspan id="loc_del" class="val" fill="#f85149">1,009,577</tspan><tspan class="sep"> )</tspan>
     </text>
   </g>
 </svg>

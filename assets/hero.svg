@@ -1,218 +1,76 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="245" viewBox="0 0 1150 245" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="148" viewBox="0 0 1150 148" fill="none">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1150" y2="245" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090d14"/>
-      <stop offset="55%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#101524"/>
+    <linearGradient id="surface" x1="0" y1="0" x2="1150" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#11161f"/>
     </linearGradient>
-    <linearGradient id="titleGrad" x1="0" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="55%" stop-color="#e6e8f0"/>
-      <stop offset="100%" stop-color="#28E0C3"/>
-    </linearGradient>
-    <linearGradient id="accentLine" x1="0" y1="0" x2="1150" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#28E0C3" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#8B7CFF" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#28E0C3" stop-opacity="0.2"/>
-    </linearGradient>
-    <linearGradient id="edgeGrad" x1="760" y1="40" x2="1100" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8B7CFF" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#28E0C3" stop-opacity="0.55"/>
-    </linearGradient>
-    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#28E0C3" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#28E0C3" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#8B7CFF" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#8B7CFF" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1c2333" stroke-width="0.7" stroke-opacity="0.55"/>
+    <pattern id="subtleGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#161b22" stroke-width="0.8"/>
     </pattern>
   </defs>
 
   <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-    .cursor { animation: blink 1.1s step-end infinite; }
-    .led { animation: pulseLed 2.2s ease-in-out infinite; }
-    .node-a { animation: nodeGlow 3.2s ease-in-out infinite; }
-    .node-b { animation: nodeGlow 3.2s ease-in-out 0.8s infinite; }
-    .node-c { animation: nodeGlow 3.2s ease-in-out 1.6s infinite; }
-    .node-d { animation: nodeGlow 3.2s ease-in-out 2.4s infinite; }
-    .flow-edge { stroke-dasharray: 5 7; animation: dashFlow 3.5s linear infinite; }
-    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
-    @keyframes pulseLed { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    @keyframes nodeGlow { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
-    @keyframes dashFlow { to { stroke-dashoffset: -48; } }
   </style>
 
-  <!-- Outer Frame -->
-  <rect width="1150" height="245" rx="18" fill="url(#bgGrad)"/>
-  <rect width="1150" height="245" rx="18" fill="url(#grid)"/>
-  <ellipse cx="940" cy="128" rx="220" ry="125" fill="url(#glowViolet)"/>
-  <ellipse cx="220" cy="145" rx="240" ry="110" fill="url(#glowCyan)"/>
-  <rect x="1" y="1" width="1148" height="243" rx="17" stroke="#2a3040" stroke-width="1.2"/>
+  <rect width="1150" height="148" rx="12" fill="url(#surface)"/>
+  <rect x="760" y="1" width="389" height="146" rx="11" fill="url(#subtleGrid)" opacity="0.75"/>
+  <rect x="0.6" y="0.6" width="1148.8" height="146.8" rx="11.4" stroke="#21262d" stroke-width="1.2"/>
 
-  <!-- Top Terminal Chrome Bar -->
-  <path d="M 1 18 Q 1 1 18 1 L 1132 1 Q 1149 1 1149 18 L 1149 38 L 1 38 Z" fill="#121824" fill-opacity="0.92"/>
-  <line x1="1" y1="38" x2="1149" y2="38" stroke="#242b3d" stroke-width="1"/>
-  <line x1="18" y1="38" x2="1132" y2="38" stroke="url(#accentLine)" stroke-width="1" stroke-opacity="0.55"/>
+  <!-- Left Editorial Identity -->
+  <text x="36" y="50" class="sans" font-size="26" font-weight="700" fill="#e6edf3" letter-spacing="-0.3">Parth Tomar</text>
+  <text x="200" y="50" class="mono" font-size="14" fill="#7d8590">@couder-04</text>
 
-  <!-- Window Controls -->
-  <circle cx="24" cy="20" r="5.5" fill="#ff5f56"/>
-  <circle cx="42" cy="20" r="5.5" fill="#ffbd2e"/>
-  <circle cx="60" cy="20" r="5.5" fill="#27c93f"/>
-
-  <text x="84" y="24" class="mono" font-size="11.5" fill="#7d8597">zsh — couder-04@iit-patna:~/neural-workstation</text>
-
-  <!-- Right Status Pill in Top Bar -->
-  <rect x="930" y="9" width="200" height="21" rx="10.5" fill="#0d1520" stroke="#28E0C3" stroke-opacity="0.4" stroke-width="1"/>
-  <circle cx="944" cy="19.5" r="3.8" fill="#28E0C3" class="led"/>
-  <text x="955" y="23.5" class="mono" font-size="10.5" fill="#28E0C3" font-weight="700">NEURAL CORE :: ONLINE</text>
-
-  <!-- Left Content: Terminal Prompt + Hero Identity -->
-  <text x="38" y="68" class="mono" font-size="12.5" fill="#8B7CFF">❯</text>
-  <text x="54" y="68" class="mono" font-size="12.5" fill="#9aa3b8">./boot_session.sh</text>
-  <text x="192" y="68" class="mono" font-size="12.5" fill="#28E0C3">--profile=couder-04</text>
-  <text x="348" y="68" class="mono" font-size="12.5" fill="#6b7388">--mode=training</text>
-  <rect x="470" y="56" width="7.5" height="14" fill="#28E0C3" class="cursor"/>
-
-  <!-- Main Name & Handle -->
-  <text x="38" y="116" class="sans" font-size="40" font-weight="800" letter-spacing="1.2" fill="url(#titleGrad)">PARTH TOMAR</text>
-  <rect x="364" y="90" width="132" height="28" rx="6" fill="#151b2b" stroke="#8B7CFF" stroke-opacity="0.55" stroke-width="1"/>
-  <text x="378" y="109" class="mono" font-size="13.5" font-weight="700" fill="#9d90ff">@couder-04</text>
-
-  <!-- Bio / Tagline -->
-  <text x="38" y="148" class="mono" font-size="13.5" fill="#e6e8f0">
-    <tspan fill="#28E0C3" font-weight="700">&gt;</tspan>
-    <tspan fill="#c9d1e3"> "i love to train neural nets" </tspan>
-    <tspan fill="#4a5368">//</tspan>
-    <tspan fill="#9aa3b8"> bare-metal C++17 tensor engines to city-scale CV</tspan>
+  <text x="36" y="80" class="sans" font-size="14" fill="#8b949e">
+    B.Tech in Computer Science &amp; Engineering · Indian Institute of Technology Patna
   </text>
 
-  <!-- Telemetry Pills Row -->
-  <!-- Pill 1 -->
-  <rect x="38" y="172" width="184" height="28" rx="6" fill="#111723" stroke="#2a3040" stroke-width="1"/>
-  <text x="50" y="190" class="mono" font-size="11.5" fill="#8B7CFF" font-weight="700">HOST</text>
-  <text x="86" y="190" class="mono" font-size="11.5" fill="#4a4f66">::</text>
-  <text x="104" y="190" class="mono" font-size="11.5" fill="#e6e8f0">CSE @ IIT Patna</text>
-
-  <!-- Pill 2 -->
-  <rect x="232" y="172" width="176" height="28" rx="6" fill="#111723" stroke="#2a3040" stroke-width="1"/>
-  <text x="244" y="190" class="mono" font-size="11.5" fill="#28E0C3" font-weight="700">LOC</text>
-  <text x="272" y="190" class="mono" font-size="11.5" fill="#4a4f66">::</text>
-  <text x="290" y="190" class="mono" font-size="11.5" fill="#e6e8f0">New Delhi, IN</text>
-
-  <!-- Pill 3 -->
-  <rect x="418" y="172" width="296" height="28" rx="6" fill="#111723" stroke="#2a3040" stroke-width="1"/>
-  <text x="430" y="190" class="mono" font-size="11.5" fill="#FFB454" font-weight="700">ARCH</text>
-  <text x="466" y="190" class="mono" font-size="11.5" fill="#4a4f66">::</text>
-  <text x="484" y="190" class="mono" font-size="11.5" fill="#e6e8f0">Deep Learning • CV • C++ Sys</text>
-
-  <!-- Subtle bottom status line -->
-  <text x="38" y="224" class="mono" font-size="11" fill="#59627a">
-    SYS.TELEMETRY [ FP16 / C++17 / PYTORCH ]  •  GRAD_NORM: STABLE  •  LOSS_OBJECTIVE: MINIMIZING
+  <text x="36" y="110" class="sans" font-size="14" fill="#c9d1d9">
+    Training neural networks and building systems — C++17 tensor runtimes, urban computer vision, and VLM evaluation.
   </text>
 
-  <!-- Vertical Divider before Neural Graph -->
-  <line x1="748" y1="48" x2="748" y2="232" stroke="#232a3b" stroke-width="1" stroke-dasharray="3 4"/>
+  <!-- Subtle Right Minimal Graph Motif (Calm Slate & Steel Blue) -->
+  <g opacity="0.9">
+    <g stroke="#262c36" stroke-width="1.1">
+      <line x1="870" y1="42"  x2="948" y2="34"/>
+      <line x1="870" y1="42"  x2="948" y2="62"/>
+      <line x1="870" y1="74"  x2="948" y2="34"/>
+      <line x1="870" y1="74"  x2="948" y2="62" stroke="#388bfd" stroke-opacity="0.45"/>
+      <line x1="870" y1="74"  x2="948" y2="90"/>
+      <line x1="870" y1="106" x2="948" y2="62"/>
+      <line x1="870" y1="106" x2="948" y2="90" stroke="#388bfd" stroke-opacity="0.45"/>
+      <line x1="870" y1="106" x2="948" y2="116"/>
 
-  <!-- Right Panel: Animated Neural Network Forward-Pass Visualizer -->
-  <g>
-    <text x="770" y="61" class="mono" font-size="10.5" fill="#7d8597" letter-spacing="0.8">FORWARD_PASS // TOPOLOGY [4×5×4×2]</text>
+      <line x1="948" y1="34"  x2="1028" y2="52"/>
+      <line x1="948" y1="62"  x2="1028" y2="52" stroke="#388bfd" stroke-opacity="0.5"/>
+      <line x1="948" y1="62"  x2="1028" y2="96"/>
+      <line x1="948" y1="90"  x2="1028" y2="52"/>
+      <line x1="948" y1="90"  x2="1028" y2="96" stroke="#388bfd" stroke-opacity="0.5"/>
+      <line x1="948" y1="116" x2="1028" y2="96"/>
 
-    <!-- Synaptic Edges L0 -> L1 -->
-    <g stroke="url(#edgeGrad)" stroke-width="1">
-      <line x1="795" y1="88"  x2="885" y2="80"/>
-      <line x1="795" y1="88"  x2="885" y2="108" class="flow-edge"/>
-      <line x1="795" y1="88"  x2="885" y2="136"/>
-      <line x1="795" y1="118" x2="885" y2="80"/>
-      <line x1="795" y1="118" x2="885" y2="108"/>
-      <line x1="795" y1="118" x2="885" y2="136" class="flow-edge"/>
-      <line x1="795" y1="118" x2="885" y2="164"/>
-      <line x1="795" y1="148" x2="885" y2="108"/>
-      <line x1="795" y1="148" x2="885" y2="136"/>
-      <line x1="795" y1="148" x2="885" y2="164" class="flow-edge"/>
-      <line x1="795" y1="148" x2="885" y2="192"/>
-      <line x1="795" y1="178" x2="885" y2="136"/>
-      <line x1="795" y1="178" x2="885" y2="164"/>
-      <line x1="795" y1="178" x2="885" y2="192" class="flow-edge"/>
-
-      <!-- Edges L1 -> L2 -->
-      <line x1="885" y1="80"  x2="985" y2="92" class="flow-edge"/>
-      <line x1="885" y1="80"  x2="985" y2="122"/>
-      <line x1="885" y1="108" x2="985" y2="92"/>
-      <line x1="885" y1="108" x2="985" y2="122" class="flow-edge"/>
-      <line x1="885" y1="108" x2="985" y2="152"/>
-      <line x1="885" y1="136" x2="985" y2="92"/>
-      <line x1="885" y1="136" x2="985" y2="122"/>
-      <line x1="885" y1="136" x2="985" y2="152" class="flow-edge"/>
-      <line x1="885" y1="136" x2="985" y2="182"/>
-      <line x1="885" y1="164" x2="985" y2="122"/>
-      <line x1="885" y1="164" x2="985" y2="152"/>
-      <line x1="885" y1="164" x2="985" y2="182" class="flow-edge"/>
-      <line x1="885" y1="192" x2="985" y2="152"/>
-      <line x1="885" y1="192" x2="985" y2="182"/>
-
-      <!-- Edges L2 -> L3 -->
-      <line x1="985" y1="92"  x2="1080" y2="118" class="flow-edge"/>
-      <line x1="985" y1="122" x2="1080" y2="118"/>
-      <line x1="985" y1="122" x2="1080" y2="156" class="flow-edge"/>
-      <line x1="985" y1="152" x2="1080" y2="118"/>
-      <line x1="985" y1="152" x2="1080" y2="156"/>
-      <line x1="985" y1="182" x2="1080" y2="156" class="flow-edge"/>
+      <line x1="1028" y1="52" x2="1096" y2="74" stroke="#58a6ff" stroke-opacity="0.6"/>
+      <line x1="1028" y1="96" x2="1096" y2="74" stroke="#58a6ff" stroke-opacity="0.6"/>
     </g>
 
-    <!-- Animated Activation Pulses traveling across layers -->
-    <circle r="3" fill="#28E0C3">
-      <animateMotion dur="2.6s" repeatCount="indefinite" path="M795,88 L885,108 L985,122 L1080,118"/>
-    </circle>
-    <circle r="3" fill="#9d90ff">
-      <animateMotion dur="3.1s" begin="0.9s" repeatCount="indefinite" path="M795,148 L885,164 L985,152 L1080,156"/>
-    </circle>
-    <circle r="2.6" fill="#FFB454">
-      <animateMotion dur="2.8s" begin="1.5s" repeatCount="indefinite" path="M795,118 L885,136 L985,92 L1080,118"/>
-    </circle>
+    <!-- Layer 1 -->
+    <circle cx="870" cy="42"  r="4.5" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+    <circle cx="870" cy="74"  r="4.5" fill="#161b22" stroke="#58a6ff" stroke-width="1.4"/>
+    <circle cx="870" cy="106" r="4.5" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
 
-    <!-- Layer 0 Nodes (Input) -->
-    <g class="node-a">
-      <circle cx="795" cy="88"  r="6.5" fill="#121826" stroke="#8B7CFF" stroke-width="1.8"/>
-      <circle cx="795" cy="118" r="6.5" fill="#121826" stroke="#8B7CFF" stroke-width="1.8"/>
-      <circle cx="795" cy="148" r="6.5" fill="#121826" stroke="#8B7CFF" stroke-width="1.8"/>
-      <circle cx="795" cy="178" r="6.5" fill="#121826" stroke="#8B7CFF" stroke-width="1.8"/>
-    </g>
+    <!-- Layer 2 -->
+    <circle cx="948" cy="34"  r="4.5" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+    <circle cx="948" cy="62"  r="4.5" fill="#121d2f" stroke="#58a6ff" stroke-width="1.5"/>
+    <circle cx="948" cy="90"  r="4.5" fill="#121d2f" stroke="#58a6ff" stroke-width="1.5"/>
+    <circle cx="948" cy="116" r="4.5" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
 
-    <!-- Layer 1 Nodes (Hidden 1) -->
-    <g class="node-b">
-      <circle cx="885" cy="80"  r="6.5" fill="#121826" stroke="#9d90ff" stroke-width="1.8"/>
-      <circle cx="885" cy="108" r="6.5" fill="#1a2236" stroke="#28E0C3" stroke-width="1.8"/>
-      <circle cx="885" cy="136" r="6.5" fill="#121826" stroke="#9d90ff" stroke-width="1.8"/>
-      <circle cx="885" cy="164" r="6.5" fill="#1a2236" stroke="#28E0C3" stroke-width="1.8"/>
-      <circle cx="885" cy="192" r="6.5" fill="#121826" stroke="#9d90ff" stroke-width="1.8"/>
-    </g>
+    <!-- Layer 3 -->
+    <circle cx="1028" cy="52" r="4.5" fill="#121d2f" stroke="#58a6ff" stroke-width="1.5"/>
+    <circle cx="1028" cy="96" r="4.5" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
 
-    <!-- Layer 2 Nodes (Hidden 2) -->
-    <g class="node-c">
-      <circle cx="985" cy="92"  r="6.5" fill="#1a2236" stroke="#28E0C3" stroke-width="1.8"/>
-      <circle cx="985" cy="122" r="6.5" fill="#121826" stroke="#8B7CFF" stroke-width="1.8"/>
-      <circle cx="985" cy="152" r="6.5" fill="#1a2236" stroke="#28E0C3" stroke-width="1.8"/>
-      <circle cx="985" cy="182" r="6.5" fill="#121826" stroke="#8B7CFF" stroke-width="1.8"/>
-    </g>
-
-    <!-- Layer 3 Nodes (Output) -->
-    <g class="node-d">
-      <circle cx="1080" cy="118" r="8" fill="#102928" stroke="#28E0C3" stroke-width="2.2"/>
-      <circle cx="1080" cy="118" r="3" fill="#28E0C3"/>
-      <circle cx="1080" cy="156" r="8" fill="#1c1936" stroke="#8B7CFF" stroke-width="2.2"/>
-      <circle cx="1080" cy="156" r="3" fill="#8B7CFF"/>
-    </g>
-
-    <!-- Telemetry Footer under Graph -->
-    <text x="770" y="224" class="mono" font-size="10.5" fill="#7d8597">
-      ∇L(θ): <tspan fill="#28E0C3" font-weight="700">0.0014</tspan>  │  EPOCH: <tspan fill="#e6e8f0">∞</tspan>  │  <tspan fill="#9d90ff">CONVERGING</tspan>
-    </text>
+    <!-- Output -->
+    <circle cx="1096" cy="74" r="6" fill="#121d2f" stroke="#58a6ff" stroke-width="1.6"/>
+    <circle cx="1096" cy="74" r="2.2" fill="#58a6ff"/>
   </g>
 </svg>
