@@ -1,36 +1,114 @@
-<a href="https://github.com/couder-04">
-  <img alt="Parth Tomar's GitHub Profile README" src="dark_mode.svg">
-</a>
+<div align="center">
+  <a href="https://github.com/couder-04">
+    <img src="assets/hero.svg" width="100%" alt="Parth Tomar — couder-04 Neural Workstation" />
+  </a>
 
-### 🛠️ Tech Stack
+  <br />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+  <a href="https://drive.google.com/file/d/1EAxZwJcYS9PG6kvQZGWMSFdkmAH7ED21/view?usp=share_link">
+    <img src="https://img.shields.io/badge/PORTFOLIO-VIEW_DOSSIER-28E0C3?style=for-the-badge&labelColor=0d1117&logo=googledrive&logoColor=28E0C3" alt="Portfolio" />
+  </a>&nbsp;
+  <a href="https://www.linkedin.com/in/parth-tomar-88b648298/">
+    <img src="https://img.shields.io/badge/LINKEDIN-PARTH_TOMAR-8B7CFF?style=for-the-badge&labelColor=0d1117" alt="LinkedIn" />
+  </a>&nbsp;
+  <a href="https://codeforces.com/profile/couder">
+    <img src="https://img.shields.io/badge/CODEFORCES-COUDER-38BDF8?style=for-the-badge&labelColor=0d1117&logo=codeforces&logoColor=38BDF8" alt="Codeforces" />
+  </a>&nbsp;
+  <a href="https://github.com/couder-04?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-35+_MODULES-FFB454?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=FFB454" alt="Repositories" />
+  </a>
+</div>
 
----
+<br />
 
-### 📌 Pinned Projects
+<p align="left">
+  <samp><b>⚡ 01 // SYSTEM_TELEMETRY :: LIVE_NEOFETCH</b></samp>
+</p>
 
-| Project | Description |
-|---|---|
-| [CrossSight](https://github.com/couder-04/CrossSight) | City-wide ANPR intelligence — Indian plate OCR, trajectory reconstruction, traffic analytics, real-time alerts, and a GIS control-room dashboard |
-| [CrossFlow](https://github.com/couder-04/CrossFlow) | City-scale traffic intelligence — ANPR sensing, flow analytics, and fuel-aware adaptive signal control in SUMO |
-| [XtraFlow](https://github.com/couder-04/XtraFlow) | Adaptive fuel-weighted traffic signals in SUMO — pressure by idle fuel class, locked benchmarks, and a YOLO CCTV feasibility demo |
-| [CortexCPP](https://github.com/couder-04/CortexCPP) | Modular deep learning framework in C++ with a custom tensor runtime, CNN construction, and end-to-end training |
-| [circuit-vault](https://github.com/couder-04/circuit-vault) | Protect Logisim `.circ` files with per-circuit finals, Git sync, import, and build-from-prompt support |
-| [NeuralAuth](https://github.com/couder-04/NeuralAuth) | Multi-task deep learning for adaptive transaction authentication — trust, risk, behavioral biometrics, and explainable policy-aware decisions |
+<div align="center">
+  <a href="https://github.com/couder-04">
+    <img src="dark_mode.svg" width="100%" alt="couder-04@parthtomar Live System Fetch & GitHub Telemetry" />
+  </a>
+</div>
 
----
+<br />
 
-### 🌐 Connect with me
+<p align="left">
+  <samp><b>🧠 02 // COMPUTE_MATRIX :: SUBSYSTEMS &amp; ARSENAL</b></samp>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-tomar-88b648298/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/couder)
+<div align="center">
+  <img src="assets/architecture.svg" width="100%" alt="Engineering Subsystems — Deep Learning, Urban Vision, C++ Architecture, Data & Simulation Infra" />
+</div>
 
----
+<br />
 
-<sub>The neofetch-style banner above (<code>light_mode.svg</code> / <code>dark_mode.svg</code>) has its GitHub Stats section (Uptime, Repos, Stars, Commits, Followers, Lines of Code) auto-updated daily by <a href="today.py"><code>today.py</code></a> via the GitHub Actions workflow in <a href=".github/workflows/main.yml"><code>.github/workflows/main.yml</code></a>. The OS / Host / Role / IDE / Languages / Hobbies fields are static — edit them directly in the two SVG files. See <a href="SETUP.md"><code>SETUP.md</code></a> for the one-time setup.</sub>
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=28E0C3" alt="Python" />
+  <img src="https://img.shields.io/badge/C++17-161b22?style=for-the-badge&logo=cplusplus&logoColor=38BDF8" alt="C++17" />
+  <img src="https://img.shields.io/badge/PyTorch-161b22?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/NumPy-161b22?style=for-the-badge&logo=numpy&logoColor=8B7CFF" alt="NumPy" />
+  <img src="https://img.shields.io/badge/OpenCV-161b22?style=for-the-badge&logo=opencv&logoColor=28E0C3" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/scikit--learn-161b22?style=for-the-badge&logo=scikitlearn&logoColor=FFB454" alt="scikit-learn" />
+  <br />
+  <img src="https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=ffffff" alt="Next.js" />
+  <img src="https://img.shields.io/badge/FastAPI-161b22?style=for-the-badge&logo=fastapi&logoColor=28E0C3" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/ClickHouse-161b22?style=for-the-badge&logo=clickhouse&logoColor=FFCC01" alt="ClickHouse" />
+  <img src="https://img.shields.io/badge/PostGIS-161b22?style=for-the-badge&logo=postgresql&logoColor=38BDF8" alt="PostGIS" />
+  <img src="https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=FFB454" alt="Linux" />
+</div>
+
+<br />
+
+<p align="left">
+  <samp><b>🚀 03 // FLAGSHIP_DEPLOYMENTS :: CLICK_MODULE_TO_INSPECT</b></samp>
+</p>
+
+<p align="center">
+  <a href="https://github.com/couder-04/CortexCPP"><img src="assets/card-cortexcpp.svg" width="49%" alt="CortexCPP — Zero-dependency C++17 Deep Learning Framework" /></a>&nbsp;<a href="https://github.com/couder-04/CrossSight"><img src="assets/card-crosssight.svg" width="49%" alt="CrossSight — City-wide ANPR & GIS Intelligence Platform" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/couder-04/CrossFlow"><img src="assets/card-crossflow.svg" width="49%" alt="CrossFlow — City-scale ANPR Traffic & SUMO Signal Control" /></a>&nbsp;<a href="https://github.com/couder-04/truthvis"><img src="assets/card-truthvis.svg" width="49%" alt="TruthVis — Synthetic Visual Task Factory & VLM Evaluation Harness" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/couder-04/circuit-vault"><img src="assets/card-circuit-vault.svg" width="49%" alt="circuit-vault — Logisim .circ Protection, Git Sync & Prompt Synthesis" /></a>&nbsp;<a href="https://github.com/couder-04/NeuralAuth"><img src="assets/card-neuralauth.svg" width="49%" alt="NeuralAuth — Multi-Task Deep Learning for Transaction Authentication" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/couder-04/AMU_EMU"><img src="assets/card-amu-emu.svg" width="49%" alt="AMU_EMU — Two-Pass Assembler & Cycle-Accurate CPU Emulator in C++11" /></a>&nbsp;<a href="https://github.com/couder-04/XtraFlow"><img src="assets/card-xtraflow.svg" width="49%" alt="XtraFlow — Fuel-Weighted Max-Pressure Traffic Control & YOLO Demo" /></a>
+</p>
+
+<details>
+<summary><samp><b>❯ ls -la ~/archive/research-benchmarks-and-engines  [expand 10 more modules]</b></samp></summary>
+<br />
+
+| Module | Subsystem | Engineering Summary |
+| :--- | :--- | :--- |
+| [**ModelShrinker**](https://github.com/couder-04/Hello-FOSS-26_ModelShrinker) | `<MODEL_COMPRESSION>` | PyTorch compression toolkit (`l1_pruning`, quantization, `compress_to_target()` latency/FLOPs budgets & fine-tuning recovery). |
+| [**nemo**](https://github.com/couder-04/nemo) | `<AGENTIC_MEMORY>` | Source-cited adaptive memory engine for humans & agents with SHA-256 revision-verified SQLite FTS5 BM25 retrieval. |
+| [**Mono3DBench**](https://github.com/couder-04/Mono3DBench) | `<3D_PERCEPTION>` | Unified evaluation benchmark comparing monocular 3D object detection models against geometric vehicle cuboid estimation. |
+| [**GeoVision**](https://github.com/couder-04/GeoVision) | `<REMOTE_SENSING>` | End-to-end satellite imagery platform for land-use classification, region similarity retrieval, XAI & temporal change detection. |
+| [**RepoRelic**](https://github.com/couder-04/RepoRelic) | `<DEV_INTELLIGENCE>` | Multi-stage autonomous AI pipeline for deep repository architecture analysis and codebase intelligence. |
+| [**VisionBench**](https://github.com/couder-04/VisionBench) | `<CV_BENCHMARK>` | 6-paradigm vision benchmark from pixel-vector Logistic Regression & SVMs to Custom CNNs, `ResNet-34`, `EfficientNet-B0` & `ViT-Base`. |
+| [**NeuroSketch**](https://github.com/couder-04/NeuroSketch) | `<NUMPY_FROM_SCRATCH>` | Pure-NumPy neural network training engine built without DL frameworks, paired with experiment tracking & an interactive canvas app. |
+| [**TranscriptMind**](https://github.com/couder-04/TranscriptMind) | `<NLP_SUMMARIZATION>` | Long-form transcript summarization benchmark spanning extractive & transformer architectures (`TextRank`, `BART`, `PEGASUS`, `T5`). |
+| [**Drive_auth_edge**](https://github.com/couder-04/Drive_auth_edge) | `<EDGE_SECURITY>` | Offline-resilient secure transaction pipeline engineered for edge in-vehicle payment authentication. |
+| [**mario-game**](https://github.com/couder-04/mario-game) | `<NEUROEVOLUTION>` | Gradient-free neural network evolution via natural selection — zero backpropagation, zero labeled training datasets. |
+
+</details>
+
+<br />
+
+<div align="center">
+  <img src="assets/footer.svg" width="100%" alt="EOF // couder-04 Neural Telemetry Footer" />
+  <br />
+  <sub>
+    <samp>
+      telemetry banner (<a href="dark_mode.svg">dark_mode.svg</a> / <a href="light_mode.svg">light_mode.svg</a>) auto-synced daily via <a href="today.py">today.py</a> &amp; <a href=".github/workflows/main.yml">GitHub Actions</a> • <a href="SETUP.md">SETUP.md</a>
+    </samp>
+  </sub>
+</div>

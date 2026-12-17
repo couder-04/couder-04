@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="208" viewBox="0 0 560 208" fill="none">
+  <defs>
+    <linearGradient id="cBg" x1="0" y1="0" x2="560" y2="208" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#181622"/>
+    </linearGradient>
+    <linearGradient id="cTop" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB454"/>
+      <stop offset="100%" stop-color="#8B7CFF" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect width="560" height="208" rx="14" fill="url(#cBg)"/>
+  <rect x="1" y="1" width="558" height="206" rx="13" stroke="#262f42" stroke-width="1.2"/>
+  <path d="M 14 1.5 L 546 1.5" stroke="url(#cTop)" stroke-width="2.2" stroke-linecap="round"/>
+
+  <rect x="22" y="22" width="10" height="10" rx="2" fill="#FFB454" fill-opacity="0.2" stroke="#FFB454" stroke-width="1.3"/>
+  <text x="40" y="32" class="mono" font-size="15.5" font-weight="700" fill="#e6e8f0">circuit-vault</text>
+
+  <rect x="372" y="16" width="166" height="23" rx="6" fill="#241c14" stroke="#FFB454" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="384" y="31.5" class="mono" font-size="10.5" font-weight="700" fill="#FFB454">LOGIC CLI • ★ 8</text>
+
+  <line x1="22" y1="50" x2="538" y2="50" stroke="#1e2536" stroke-width="1"/>
+
+  <text x="22" y="76" class="sans" font-size="13" fill="#c7d0e2">Digital logic workflow &amp; protection engine for Logisim .circ</text>
+  <text x="22" y="96" class="sans" font-size="13" fill="#c7d0e2">schematics — per-circuit finalization locks, automated Git</text>
+  <text x="22" y="116" class="sans" font-size="13" fill="#c7d0e2">synchronization, circuit import &amp; build-from-prompt synthesis.</text>
+
+  <g transform="translate(22, 138)">
+    <rect x="0" y="0" width="72" height="22" rx="5" fill="#151d2e" stroke="#2a334a" stroke-width="1"/>
+    <circle cx="11" cy="11" r="3" fill="#3776AB"/>
+    <text x="20" y="15" class="mono" font-size="10.5" fill="#d5dcf0">Python</text>
+
+    <rect x="80" y="0" width="110" height="22" rx="5" fill="#151d2e" stroke="#2a334a" stroke-width="1"/>
+    <text x="90" y="15" class="mono" font-size="10.5" fill="#9aa4bc">Logisim .circ</text>
+
+    <rect x="198" y="0" width="84" height="22" rx="5" fill="#151d2e" stroke="#2a334a" stroke-width="1"/>
+    <text x="208" y="15" class="mono" font-size="10.5" fill="#9aa4bc">Git Sync</text>
+
+    <rect x="290" y="0" width="132" height="22" rx="5" fill="#151d2e" stroke="#2a334a" stroke-width="1"/>
+    <text x="300" y="15" class="mono" font-size="10.5" fill="#9aa4bc">Prompt Synthesis</text>
+  </g>
+
+  <text x="22" y="188" class="mono" font-size="11" fill="#636d85">★ 8  •  HARDWARE LAB AUTOMATION</text>
+  <text x="438" y="188" class="mono" font-size="11" font-weight="700" fill="#FFB454">INSPECT REPO ↗</text>
+</svg>

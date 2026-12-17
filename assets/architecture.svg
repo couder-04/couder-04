@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="318" viewBox="0 0 1150 318" fill="none">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="1150" y2="318" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="busLine" x1="40" y1="0" x2="1110" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#28E0C3" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#8B7CFF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FFB454" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .bus { stroke-dasharray: 6 6; animation: busMove 3s linear infinite; }
+    @keyframes busMove { to { stroke-dashoffset: -48; } }
+  </style>
+
+  <!-- Outer Card -->
+  <rect width="1150" height="318" rx="18" fill="url(#archBg)"/>
+  <rect x="1" y="1" width="1148" height="316" rx="17" stroke="#2a3040" stroke-width="1.2"/>
+
+  <!-- Section Header -->
+  <text x="34" y="34" class="mono" font-size="13" font-weight="700" fill="#28E0C3">◈ ENGINEERING SUBSYSTEMS // COMPUTE &amp; RESEARCH MATRIX</text>
+  <text x="905" y="34" class="mono" font-size="11" fill="#5e677e">BUS.CLOCK :: 4 ACTIVE DOMAINS</text>
+  <line x1="34" y1="48" x2="1116" y2="48" stroke="#22293a" stroke-width="1"/>
+  <line x1="34" y1="48" x2="1116" y2="48" stroke="url(#busLine)" stroke-width="1.2" class="bus"/>
+
+  <!-- Quadrant 1: Top-Left (Deep Learning & Runtimes) -->
+  <g transform="translate(30, 64)">
+    <rect width="532" height="110" rx="12" fill="#111723" stroke="#232c3f" stroke-width="1"/>
+    <rect x="0" y="16" width="3.5" height="78" rx="1.75" fill="#28E0C3"/>
+    <text x="20" y="28" class="mono" font-size="12.5" font-weight="700" fill="#28E0C3">[01] DEEP LEARNING &amp; TENSOR RUNTIMES</text>
+    <text x="415" y="28" class="mono" font-size="10.5" fill="#5e677e">CORE :: ML/DL</text>
+    <text x="20" y="52" class="sans" font-size="12.5" fill="#c9d1e3">Custom C++17 contiguous tensor engine, hand-written backprop, multi-task</text>
+    <text x="20" y="70" class="sans" font-size="12.5" fill="#c9d1e3">neural authentication, L1 filter pruning, quantization &amp; neuroevolution.</text>
+    <text x="20" y="94" class="mono" font-size="11" fill="#8B7CFF">PyTorch  •  C++17 Tensor Core  •  NumPy  •  Model Compression  •  scikit-learn</text>
+  </g>
+
+  <!-- Quadrant 2: Top-Right (Computer Vision & Multimodal) -->
+  <g transform="translate(588, 64)">
+    <rect width="532" height="110" rx="12" fill="#111723" stroke="#232c3f" stroke-width="1"/>
+    <rect x="0" y="16" width="3.5" height="78" rx="1.75" fill="#8B7CFF"/>
+    <text x="20" y="28" class="mono" font-size="12.5" font-weight="700" fill="#9d90ff">[02] URBAN VISION &amp; MULTIMODAL EVALS</text>
+    <text x="412" y="28" class="mono" font-size="10.5" fill="#5e677e">CORE :: CV/VLM</text>
+    <text x="20" y="52" class="sans" font-size="12.5" fill="#c9d1e3">City-wide ANPR &amp; Indian plate OCR, multi-cam trajectory reconstruction,</text>
+    <text x="20" y="70" class="sans" font-size="12.5" fill="#c9d1e3">monocular 3D cuboids, satellite vision &amp; scene-graph VLM harnesses.</text>
+    <text x="20" y="94" class="mono" font-size="11" fill="#28E0C3">YOLO  •  OpenCV  •  ViT / ResNet  •  OCR  •  Scene-Graph Verification</text>
+  </g>
+
+  <!-- Quadrant 3: Bottom-Left (Systems & Computer Architecture) -->
+  <g transform="translate(30, 190)">
+    <rect width="532" height="110" rx="12" fill="#111723" stroke="#232c3f" stroke-width="1"/>
+    <rect x="0" y="16" width="3.5" height="78" rx="1.75" fill="#FFB454"/>
+    <text x="20" y="28" class="mono" font-size="12.5" font-weight="700" fill="#FFB454">[03] BARE-METAL C++ &amp; HARDWARE ARCH</text>
+    <text x="405" y="28" class="mono" font-size="10.5" fill="#5e677e">CORE :: SYSTEMS</text>
+    <text x="20" y="52" class="sans" font-size="12.5" fill="#c9d1e3">Zero-dependency C++11/17 engineering, two-pass custom ISA assembler &amp;</text>
+    <text x="20" y="70" class="sans" font-size="12.5" fill="#c9d1e3">cycle-accurate CPU emulator, digital logic protection &amp; edge control.</text>
+    <text x="20" y="94" class="mono" font-size="11" fill="#FFB454">C++11 / C++17  •  Custom ISA  •  Emulators  •  Logisim (.circ)  •  Edge IoT</text>
+  </g>
+
+  <!-- Quadrant 4: Bottom-Right (Simulation, Data & Agentic Infra) -->
+  <g transform="translate(588, 190)">
+    <rect width="532" height="110" rx="12" fill="#111723" stroke="#232c3f" stroke-width="1"/>
+    <rect x="0" y="16" width="3.5" height="78" rx="1.75" fill="#38BDF8"/>
+    <text x="20" y="28" class="mono" font-size="12.5" font-weight="700" fill="#38BDF8">[04] SIMULATION, GIS &amp; AGENTIC INFRA</text>
+    <text x="415" y="28" class="mono" font-size="10.5" fill="#5e677e">CORE :: INFRA</text>
+    <text x="20" y="52" class="sans" font-size="12.5" fill="#c9d1e3">Fuel-weighted max-pressure traffic signal control in SUMO, real-time GIS</text>
+    <text x="20" y="70" class="sans" font-size="12.5" fill="#c9d1e3">control rooms, SHA-256 cited agent memory &amp; autonomous repo analysis.</text>
+    <text x="20" y="94" class="mono" font-size="11" fill="#38BDF8">FastAPI  •  Next.js  •  ClickHouse  •  PostGIS  •  SUMO  •  SQLite FTS5</text>
+  </g>
+</svg>

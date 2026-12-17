@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="208" viewBox="0 0 560 208" fill="none">
+  <defs>
+    <linearGradient id="cBg" x1="0" y1="0" x2="560" y2="208" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111926"/>
+    </linearGradient>
+    <linearGradient id="cTop" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B7CFF" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect width="560" height="208" rx="14" fill="url(#cBg)"/>
+  <rect x="1" y="1" width="558" height="206" rx="13" stroke="#262f42" stroke-width="1.2"/>
+  <path d="M 14 1.5 L 546 1.5" stroke="url(#cTop)" stroke-width="2.2" stroke-linecap="round"/>
+
+  <rect x="22" y="22" width="10" height="10" rx="2" fill="#38BDF8" fill-opacity="0.2" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="40" y="32" class="mono" font-size="15.5" font-weight="700" fill="#e6e8f0">XtraFlow</text>
+
+  <rect x="358" y="16" width="180" height="23" rx="6" fill="#112230" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="370" y="31.5" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8">MAX-PRESSURE • YOLO</text>
+
+  <line x1="22" y1="50" x2="538" y2="50" stroke="#1e2536" stroke-width="1"/>
+
+  <text x="22" y="76" class="sans" font-size="13" fill="#c7d0e2">Fuel-weighted adaptive traffic signals in SUMO — weighting</text>
+  <text x="22" y="96" class="sans" font-size="13" fill="#c7d0e2">lane pressure by vehicle idle-fuel burn class with locked</text>
+  <text x="22" y="116" class="sans" font-size="13" fill="#c7d0e2">reproducible benchmarks and a YOLO CCTV sensing pipeline.</text>
+
+  <g transform="translate(22, 138)">
+    <rect x="0" y="0" width="72" height="22" rx="5" fill="#151d2e" stroke="#2a334a" stroke-width="1"/>
+    <circle cx="11" cy="11" r="3" fill="#3776AB"/>
+    <text x="20" y="15" class="mono" font-size="10.5" fill="#d5dcf0">Python</text>
+
+    <rect x="80" y="0" width="60" height="22" rx="5" fill="#151d2e" stroke="#2a334a" stroke-width="1"/>
+    <text x="90" y="15" class="mono" font-size="10.5" fill="#9aa4bc">YOLO</text>
+
+    <rect x="148" y="0" width="110" height="22" rx="5" fill="#151d2e" stroke="#2a334a" stroke-width="1"/>
+    <text x="158" y="15" class="mono" font-size="10.5" fill="#9aa4bc">Max-Pressure</text>
+
+    <rect x="266" y="0" width="62" height="22" rx="5" fill="#151d2e" stroke="#2a334a" stroke-width="1"/>
+    <text x="276" y="15" class="mono" font-size="10.5" fill="#9aa4bc">SUMO</text>
+
+    <rect x="336" y="0" width="50" height="22" rx="5" fill="#151d2e" stroke="#2a334a" stroke-width="1"/>
+    <text x="351" y="15" class="mono" font-size="10.5" fill="#9aa4bc">RL</text>
+  </g>
+
+  <text x="22" y="188" class="mono" font-size="11" fill="#636d85">LOCKED BENCHMARKS • CCTV DEMO</text>
+  <text x="438" y="188" class="mono" font-size="11" font-weight="700" fill="#38BDF8">INSPECT REPO ↗</text>
+</svg>

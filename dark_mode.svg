@@ -63,39 +63,39 @@
     <line x1="500" y1="58" x2="1090" y2="58" class="rule"/>
 
     <text x="500" y="84" font-size="14">
-      <tspan class="key">OS</tspan><tspan class="sep">: ..................... </tspan><tspan class="val" id="os_data">MacOS</tspan>
+      <tspan class="key">OS</tspan><tspan class="sep">: ..................... </tspan><tspan class="val" id="os_data">macOS / Linux</tspan>
     </text>
     <text x="500" y="108" font-size="14">
-      <tspan class="key">Uptime</tspan><tspan class="sep">: ................. </tspan><tspan id="uptime_data" class="val">19 years, 10 months, 5 days</tspan><tspan id="uptime_data_dots" class="sep"></tspan>
+      <tspan class="key">Uptime</tspan><tspan class="sep">: ................. </tspan><tspan id="uptime_data" class="val">20 years, 0 months, 13 days</tspan><tspan id="uptime_data_dots" class="sep"></tspan>
     </text>
     <text x="500" y="132" font-size="14">
       <tspan class="key">Host</tspan><tspan class="sep">: ................... </tspan><tspan class="val" id="host_data">Indian Institute of Technology, Patna</tspan>
     </text>
     <text x="500" y="156" font-size="14">
-      <tspan class="key">Role</tspan><tspan class="sep">: ................... </tspan><tspan class="val" id="role_data">ML / DL &amp; Computer Vision Enthusiast</tspan>
+      <tspan class="key">Role</tspan><tspan class="sep">: ................... </tspan><tspan class="val" id="role_data">Deep Learning, CV &amp; Systems Builder</tspan>
     </text>
     <text x="500" y="180" font-size="14">
-      <tspan class="key">IDE</tspan><tspan class="sep">: .................... </tspan><tspan class="val" id="ide_data">VS Code, Jupyter, PyCharm</tspan>
+      <tspan class="key">IDE</tspan><tspan class="sep">: .................... </tspan><tspan class="val" id="ide_data">Cursor, VS Code, Jupyter, Vim</tspan>
     </text>
 
     <text x="500" y="212" font-size="14">
-      <tspan class="key">Languages.Programming</tspan><tspan class="sep">: .... </tspan><tspan class="val">Python, C++, JavaScript</tspan>
+      <tspan class="key">Languages.Core</tspan><tspan class="sep">: ......... </tspan><tspan class="val">Python, C++17, TypeScript, SQL</tspan>
     </text>
     <text x="500" y="236" font-size="14">
-      <tspan class="key">Languages.ML</tspan><tspan class="sep">: .............. </tspan><tspan class="val">PyTorch, NumPy, scikit-learn</tspan>
+      <tspan class="key">Stack.Neural</tspan><tspan class="sep">: ........... </tspan><tspan class="val">PyTorch, NumPy, YOLO, OpenCV, ViT</tspan>
     </text>
     <text x="500" y="260" font-size="14">
-      <tspan class="key">Languages.Web</tspan><tspan class="sep">: ............. </tspan><tspan class="val">TypeScript, Next.js</tspan>
+      <tspan class="key">Stack.Infra</tspan><tspan class="sep">: ............ </tspan><tspan class="val">FastAPI, ClickHouse, PostGIS, Docker</tspan>
     </text>
     <text x="500" y="284" font-size="14">
-      <tspan class="key">Frameworks</tspan><tspan class="sep">: ................ </tspan><tspan class="val">Next.js, FastAPI, React</tspan>
+      <tspan class="key">Stack.Web_Sim</tspan><tspan class="sep">: .......... </tspan><tspan class="val">Next.js, React, SUMO, SQLite FTS5</tspan>
     </text>
 
     <text x="500" y="316" font-size="14">
-      <tspan class="key">Hobbies.Software</tspan><tspan class="sep">: ......... </tspan><tspan class="val">Building CV/NLP models, Competitive coding</tspan>
+      <tspan class="key">Hobbies.Software</tspan><tspan class="sep">: ....... </tspan><tspan class="val">Training Neural Nets, Systems &amp; CP</tspan>
     </text>
     <text x="500" y="340" font-size="14">
-      <tspan class="key">Focus</tspan><tspan class="sep">: .................. </tspan><tspan class="val">Computer Vision &amp; Deep Learning</tspan>
+      <tspan class="key">Focus</tspan><tspan class="sep">: .................. </tspan><tspan class="val">DL Runtimes, Urban Vision &amp; VLM Evals</tspan>
     </text>
 
     <text x="500" y="372" class="section">- Contact</text>
