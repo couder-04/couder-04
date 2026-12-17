@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="36" viewBox="0 0 186 36" fill="none">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+  <rect width="186" height="36" rx="8" fill="#0d131f"/>
+  <rect x="0.6" y="0.6" width="184.8" height="34.8" rx="7.4" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="12" y1="1" x2="174" y2="1" stroke="#94A3B8" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Codeforces 3-Bar Vector Icon (Harmonized Palette) -->
+  <g transform="translate(16, 11)">
+    <rect x="0" y="4" width="3.5" height="10" rx="1" fill="#38BDF8"/>
+    <rect x="5.5" y="0" width="3.5" height="14" rx="1" fill="#60A5FA"/>
+    <rect x="11" y="6" width="3.5" height="8" rx="1" fill="#34D399"/>
+  </g>
+
+  <text x="40" y="22.5" class="sans" font-size="12.5" font-weight="500" fill="#CBD5E1">Codeforces</text>
+  <text x="114" y="22.5" class="sans" font-size="12" fill="#475569">·</text>
+  <text x="124" y="22.5" class="mono" font-size="12" font-weight="600" fill="#60A5FA">couder</text>
+</svg>

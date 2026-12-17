@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="252" viewBox="0 0 1150 252" fill="none">
+  <defs>
+    <linearGradient id="pipeBg" x1="0" y1="0" x2="1150" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080b11"/>
+      <stop offset="100%" stop-color="#0c111b"/>
+    </linearGradient>
+    <linearGradient id="pipeSpec" x1="0" y1="0" x2="1150" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#93C5FD" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  <!-- Outer Container -->
+  <rect width="1150" height="252" rx="14" fill="url(#pipeBg)"/>
+  <rect x="0.6" y="0.6" width="1148.8" height="250.8" rx="13.4" stroke="#1e2736" stroke-width="1.2"/>
+  <line x1="40" y1="1" x2="1110" y2="1" stroke="url(#pipeSpec)" stroke-width="1.2"/>
+
+  <!-- Header Bar -->
+  <text x="28" y="31" class="mono" font-size="11.5" font-weight="600" fill="#94A3B8" letter-spacing="0.8">ENGINEERING ARCHITECTURE &amp; CORE STACK</text>
+  <text x="1122" y="31" text-anchor="end" class="mono" font-size="11" fill="#475569">BARE-METAL  ──▶  RUNTIMES  ──▶  PERCEPTION  ──▶  PRODUCTION</text>
+  <line x1="28" y1="44" x2="1122" y2="44" stroke="#182232" stroke-width="1"/>
+
+  <!-- Column 1: Deep Learning & Tensor Runtimes -->
+  <g transform="translate(24, 58)">
+    <rect width="263" height="174" rx="10" fill="#0d131f" stroke="#1b2638" stroke-width="1"/>
+    <line x1="14" y1="0.5" x2="249" y2="0.5" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Tensor Cube Vector Icon -->
+    <rect x="16" y="16" width="30" height="30" rx="7" fill="#111d30" stroke="#223859" stroke-width="1"/>
+    <g transform="translate(23, 22)" stroke="#60A5FA" stroke-width="1.4" stroke-linejoin="round" fill="none">
+      <polygon points="8,0 16,4.5 16,13.5 8,18 0,13.5 0,4.5"/>
+      <polyline points="0,4.5 8,9 16,4.5"/>
+      <line x1="8" y1="9" x2="8" y2="18"/>
+    </g>
+
+    <text x="56" y="29" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">DL &amp; Tensor Runtimes</text>
+    <text x="56" y="44" class="mono" font-size="10.5" fill="#60A5FA">From-Scratch &amp; PyTorch</text>
+
+    <text x="16" y="72" class="sans" font-size="12" fill="#94A3B8">Contiguous tensor storage, custom</text>
+    <text x="16" y="90" class="sans" font-size="12" fill="#94A3B8">backprop &amp; optimizers, L1 filter</text>
+    <text x="16" y="108" class="sans" font-size="12" fill="#94A3B8">pruning, quantization &amp; multi-task.</text>
+
+    <line x1="16" y1="126" x2="247" y2="126" stroke="#182232" stroke-width="1"/>
+    <text x="16" y="146" class="mono" font-size="10.5" fill="#CBD5E1">PyTorch · C++17 · NumPy</text>
+    <text x="16" y="162" class="mono" font-size="10.5" fill="#64748B">scikit-learn · Compression</text>
+  </g>
+
+  <!-- Column 2: Computer Vision & Multimodal VLM -->
+  <g transform="translate(303, 58)">
+    <rect width="263" height="174" rx="10" fill="#0d131f" stroke="#1b2638" stroke-width="1"/>
+    <line x1="14" y1="0.5" x2="249" y2="0.5" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Vision Reticle Icon -->
+    <rect x="16" y="16" width="30" height="30" rx="7" fill="#102030" stroke="#1e3a54" stroke-width="1"/>
+    <g transform="translate(23, 23)" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round" fill="none">
+      <path d="M1 5V2a1 1 0 0 1 1-1h3M11 1h3a1 1 0 0 1 1 1v3M15 11v3a1 1 0 0 1-1 1h-3M5 15H2a1 1 0 0 1-1-1v-3"/>
+      <circle cx="8" cy="8" r="2.5"/>
+    </g>
+
+    <text x="56" y="29" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Vision &amp; VLM Evals</text>
+    <text x="56" y="44" class="mono" font-size="10.5" fill="#38BDF8">2D / 3D &amp; Multimodal</text>
+
+    <text x="16" y="72" class="sans" font-size="12" fill="#94A3B8">City-wide ANPR &amp; plate OCR, multi-</text>
+    <text x="16" y="90" class="sans" font-size="12" fill="#94A3B8">camera trajectories, monocular 3D</text>
+    <text x="16" y="108" class="sans" font-size="12" fill="#94A3B8">cuboids &amp; scene-graph VLM checks.</text>
+
+    <line x1="16" y1="126" x2="247" y2="126" stroke="#182232" stroke-width="1"/>
+    <text x="16" y="146" class="mono" font-size="10.5" fill="#CBD5E1">YOLO · OpenCV · ViT · ResNet</text>
+    <text x="16" y="162" class="mono" font-size="10.5" fill="#64748B">Gemini VLM · Scene Graphs</text>
+  </g>
+
+  <!-- Column 3: Bare-Metal Systems & Computer Architecture -->
+  <g transform="translate(582, 58)">
+    <rect width="263" height="174" rx="10" fill="#0d131f" stroke="#1b2638" stroke-width="1"/>
+    <line x1="14" y1="0.5" x2="249" y2="0.5" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- CPU Chip Die Icon -->
+    <rect x="16" y="16" width="30" height="30" rx="7" fill="#151930" stroke="#283059" stroke-width="1"/>
+    <g transform="translate(23, 23)" stroke="#818CF8" stroke-width="1.4" stroke-linecap="round" fill="none">
+      <rect x="3" y="3" width="10" height="10" rx="2"/>
+      <rect x="6" y="6" width="4" height="4" rx="0.5"/>
+      <line x1="6" y1="0.5" x2="6" y2="3"/><line x1="10" y1="0.5" x2="10" y2="3"/>
+      <line x1="6" y1="13" x2="6" y2="15.5"/><line x1="10" y1="13" x2="10" y2="15.5"/>
+      <line x1="0.5" y1="6" x2="3" y2="6"/><line x1="0.5" y1="10" x2="3" y2="10"/>
+      <line x1="13" y1="6" x2="15.5" y2="6"/><line x1="13" y1="10" x2="15.5" y2="10"/>
+    </g>
+
+    <text x="56" y="29" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Systems &amp; CPU Arch</text>
+    <text x="56" y="44" class="mono" font-size="10.5" fill="#818CF8">Zero-Dependency C++</text>
+
+    <text x="16" y="72" class="sans" font-size="12" fill="#94A3B8">Two-pass custom ISA assembler,</text>
+    <text x="16" y="90" class="sans" font-size="12" fill="#94A3B8">cycle-accurate CPU emulator, digital</text>
+    <text x="16" y="108" class="sans" font-size="12" fill="#94A3B8">logic .circ tooling &amp; edge control.</text>
+
+    <line x1="16" y1="126" x2="247" y2="126" stroke="#182232" stroke-width="1"/>
+    <text x="16" y="146" class="mono" font-size="10.5" fill="#CBD5E1">C++11 / C++17 · Custom ISA</text>
+    <text x="16" y="162" class="mono" font-size="10.5" fill="#64748B">Logisim CLI · Linux · Git</text>
+  </g>
+
+  <!-- Column 4: Data, Simulation & Agent Infrastructure -->
+  <g transform="translate(861, 58)">
+    <rect width="265" height="174" rx="10" fill="#0d131f" stroke="#1b2638" stroke-width="1"/>
+    <line x1="14" y1="0.5" x2="251" y2="0.5" stroke="#34D399" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Data & Network Graph Icon -->
+    <rect x="16" y="16" width="30" height="30" rx="7" fill="#0d231f" stroke="#184238" stroke-width="1"/>
+    <g transform="translate(23, 23)" stroke="#34D399" stroke-width="1.4" stroke-linecap="round" fill="none">
+      <ellipse cx="8" cy="3.5" rx="6" ry="2.5"/>
+      <path d="M2 3.5v4.5c0 1.38 2.69 2.5 6 2.5s6-1.12 6-2.5V3.5"/>
+      <path d="M2 8v4.5c0 1.38 2.69 2.5 6 2.5s6-1.12 6-2.5V8"/>
+    </g>
+
+    <text x="56" y="29" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Data, GIS &amp; Simulation</text>
+    <text x="56" y="44" class="mono" font-size="10.5" fill="#34D399">Real-Time &amp; Agent Infra</text>
+
+    <text x="16" y="72" class="sans" font-size="12" fill="#94A3B8">Fuel-weighted max-pressure traffic</text>
+    <text x="16" y="90" class="sans" font-size="12" fill="#94A3B8">control in SUMO, GIS dashboards,</text>
+    <text x="16" y="108" class="sans" font-size="12" fill="#94A3B8">&amp; SHA-256 cited FTS5 agent memory.</text>
+
+    <line x1="16" y1="126" x2="249" y2="126" stroke="#182232" stroke-width="1"/>
+    <text x="16" y="146" class="mono" font-size="10.5" fill="#CBD5E1">FastAPI · Next.js · ClickHouse</text>
+    <text x="16" y="162" class="mono" font-size="10.5" fill="#64748B">PostGIS · SUMO · Docker</text>
+  </g>
+</svg>

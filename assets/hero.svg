@@ -1,76 +1,170 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="148" viewBox="0 0 1150 148" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="272" viewBox="0 0 1150 272" fill="none">
   <defs>
-    <linearGradient id="surface" x1="0" y1="0" x2="1150" y2="148" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#11161f"/>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1150" y2="272" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080b11"/>
+      <stop offset="55%" stop-color="#0b1019"/>
+      <stop offset="100%" stop-color="#0f1623"/>
     </linearGradient>
-    <pattern id="subtleGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#161b22" stroke-width="0.8"/>
+    <linearGradient id="topSpecular" x1="0" y1="0" x2="1150" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#93C5FD" stop-opacity="0.42"/>
+      <stop offset="70%" stop-color="#34D399" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambientBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ambientMint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lossArea" x1="0" y1="78" x2="0" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="accArea" x1="0" y1="78" x2="0" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.0"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#1e293b" fill-opacity="0.8"/>
     </pattern>
   </defs>
 
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .live-dot { animation: softPulse 2.6s ease-in-out infinite; }
+    @keyframes softPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
   </style>
 
-  <rect width="1150" height="148" rx="12" fill="url(#surface)"/>
-  <rect x="760" y="1" width="389" height="146" rx="11" fill="url(#subtleGrid)" opacity="0.75"/>
-  <rect x="0.6" y="0.6" width="1148.8" height="146.8" rx="11.4" stroke="#21262d" stroke-width="1.2"/>
+  <!-- Main Frame -->
+  <rect width="1150" height="272" rx="14" fill="url(#heroBg)"/>
+  <rect width="1150" height="272" rx="14" fill="url(#dotGrid)"/>
+  <ellipse cx="220" cy="40" rx="320" ry="150" fill="url(#ambientBlue)"/>
+  <ellipse cx="940" cy="210" rx="260" ry="130" fill="url(#ambientMint)"/>
+  <rect x="0.6" y="0.6" width="1148.8" height="270.8" rx="13.4" stroke="#1e2736" stroke-width="1.2"/>
+  <line x1="40" y1="1" x2="1110" y2="1" stroke="url(#topSpecular)" stroke-width="1.2"/>
 
-  <!-- Left Editorial Identity -->
-  <text x="36" y="50" class="sans" font-size="26" font-weight="700" fill="#e6edf3" letter-spacing="-0.3">Parth Tomar</text>
-  <text x="200" y="50" class="mono" font-size="14" fill="#7d8590">@couder-04</text>
+  <!-- Left Column: Identity & Engineering Pillars -->
+  <!-- Eyebrow Pill -->
+  <rect x="38" y="28" width="298" height="24" rx="12" fill="#0f1726" stroke="#1e2c42" stroke-width="1"/>
+  <circle cx="52" cy="40" r="3.5" fill="#34D399" class="live-dot"/>
+  <text x="64" y="44" class="mono" font-size="11" fill="#94A3B8" letter-spacing="0.4">B.TECH CSE · IIT PATNA  ·  NEW DELHI</text>
 
-  <text x="36" y="80" class="sans" font-size="14" fill="#8b949e">
-    B.Tech in Computer Science &amp; Engineering · Indian Institute of Technology Patna
+  <!-- Name + Handle Badge -->
+  <text x="38" y="96" class="sans" font-size="38" font-weight="700" fill="#F8FAFC" letter-spacing="-0.8">Parth Tomar</text>
+  <rect x="274" y="71" width="114" height="28" rx="7" fill="#111c2e" stroke="#243857" stroke-width="1"/>
+  <text x="287" y="89.5" class="mono" font-size="13" font-weight="600" fill="#60A5FA">@couder-04</text>
+
+  <!-- Subtitle & Philosophy -->
+  <text x="38" y="128" class="mono" font-size="13" fill="#60A5FA">// "i love to train neural nets"</text>
+  <text x="38" y="152" class="sans" font-size="14" fill="#94A3B8">
+    Building zero-dependency C++17 deep learning runtimes, city-scale computer vision systems,
+  </text>
+  <text x="38" y="172" class="sans" font-size="14" fill="#94A3B8">
+    adaptive traffic control simulations, and multimodal VLM evaluation harnesses.
   </text>
 
-  <text x="36" y="110" class="sans" font-size="14" fill="#c9d1d9">
-    Training neural networks and building systems — C++17 tensor runtimes, urban computer vision, and VLM evaluation.
-  </text>
+  <!-- 4 Precision Engineering Micro-Cards -->
+  <g transform="translate(38, 196)">
+    <!-- Pillar 1 -->
+    <rect x="0" y="0" width="152" height="48" rx="8" fill="#0d1421" stroke="#1d2638" stroke-width="1"/>
+    <circle cx="16" cy="17" r="3" fill="#60A5FA"/>
+    <text x="25" y="20.5" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">DL Runtimes</text>
+    <text x="14" y="37" class="mono" font-size="10.5" fill="#64748B">PyTorch · C++17</text>
 
-  <!-- Subtle Right Minimal Graph Motif (Calm Slate & Steel Blue) -->
-  <g opacity="0.9">
-    <g stroke="#262c36" stroke-width="1.1">
-      <line x1="870" y1="42"  x2="948" y2="34"/>
-      <line x1="870" y1="42"  x2="948" y2="62"/>
-      <line x1="870" y1="74"  x2="948" y2="34"/>
-      <line x1="870" y1="74"  x2="948" y2="62" stroke="#388bfd" stroke-opacity="0.45"/>
-      <line x1="870" y1="74"  x2="948" y2="90"/>
-      <line x1="870" y1="106" x2="948" y2="62"/>
-      <line x1="870" y1="106" x2="948" y2="90" stroke="#388bfd" stroke-opacity="0.45"/>
-      <line x1="870" y1="106" x2="948" y2="116"/>
+    <!-- Pillar 2 -->
+    <rect x="162" y="0" width="152" height="48" rx="8" fill="#0d1421" stroke="#1d2638" stroke-width="1"/>
+    <circle cx="178" cy="17" r="3" fill="#38BDF8"/>
+    <text x="187" y="20.5" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">Urban Vision</text>
+    <text x="176" y="37" class="mono" font-size="10.5" fill="#64748B">YOLO · OCR · GIS</text>
 
-      <line x1="948" y1="34"  x2="1028" y2="52"/>
-      <line x1="948" y1="62"  x2="1028" y2="52" stroke="#388bfd" stroke-opacity="0.5"/>
-      <line x1="948" y1="62"  x2="1028" y2="96"/>
-      <line x1="948" y1="90"  x2="1028" y2="52"/>
-      <line x1="948" y1="90"  x2="1028" y2="96" stroke="#388bfd" stroke-opacity="0.5"/>
-      <line x1="948" y1="116" x2="1028" y2="96"/>
+    <!-- Pillar 3 -->
+    <rect x="324" y="0" width="152" height="48" rx="8" fill="#0d1421" stroke="#1d2638" stroke-width="1"/>
+    <circle cx="340" cy="17" r="3" fill="#34D399"/>
+    <text x="349" y="20.5" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">VLM &amp; Memory</text>
+    <text x="338" y="37" class="mono" font-size="10.5" fill="#64748B">Evals · FTS5 BM25</text>
 
-      <line x1="1028" y1="52" x2="1096" y2="74" stroke="#58a6ff" stroke-opacity="0.6"/>
-      <line x1="1028" y1="96" x2="1096" y2="74" stroke="#58a6ff" stroke-opacity="0.6"/>
-    </g>
+    <!-- Pillar 4 -->
+    <rect x="486" y="0" width="152" height="48" rx="8" fill="#0d1421" stroke="#1d2638" stroke-width="1"/>
+    <circle cx="502" cy="17" r="3" fill="#818CF8"/>
+    <text x="511" y="20.5" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">Systems &amp; Sim</text>
+    <text x="500" y="37" class="mono" font-size="10.5" fill="#64748B">Custom ISA · SUMO</text>
+  </g>
 
-    <!-- Layer 1 -->
-    <circle cx="870" cy="42"  r="4.5" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
-    <circle cx="870" cy="74"  r="4.5" fill="#161b22" stroke="#58a6ff" stroke-width="1.4"/>
-    <circle cx="870" cy="106" r="4.5" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+  <!-- Right Panel: Realistic ML Training Monitor (W&B / Modal style) -->
+  <g transform="translate(714, 24)">
+    <rect width="402" height="224" rx="11" fill="#0b101a" stroke="#1e293b" stroke-width="1.1"/>
+    <line x1="16" y1="0.6" x2="386" y2="0.6" stroke="#93C5FD" stroke-opacity="0.25" stroke-width="1"/>
 
-    <!-- Layer 2 -->
-    <circle cx="948" cy="34"  r="4.5" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
-    <circle cx="948" cy="62"  r="4.5" fill="#121d2f" stroke="#58a6ff" stroke-width="1.5"/>
-    <circle cx="948" cy="90"  r="4.5" fill="#121d2f" stroke="#58a6ff" stroke-width="1.5"/>
-    <circle cx="948" cy="116" r="4.5" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+    <!-- Monitor Header -->
+    <text x="18" y="24" class="mono" font-size="11" font-weight="600" fill="#CBD5E1">train/telemetry</text>
+    <text x="130" y="24" class="mono" font-size="10.5" fill="#64748B">· AdamW (3e-4, fp16)</text>
 
-    <!-- Layer 3 -->
-    <circle cx="1028" cy="52" r="4.5" fill="#121d2f" stroke="#58a6ff" stroke-width="1.5"/>
-    <circle cx="1028" cy="96" r="4.5" fill="#161b22" stroke="#30363d" stroke-width="1.4"/>
+    <rect x="304" y="11" width="82" height="18" rx="9" fill="#0d231d" stroke="#10B981" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="315" cy="20" r="2.8" fill="#34D399" class="live-dot"/>
+    <text x="323" y="23.5" class="mono" font-size="9.5" font-weight="600" fill="#34D399">CONVERGED</text>
 
-    <!-- Output -->
-    <circle cx="1096" cy="74" r="6" fill="#121d2f" stroke="#58a6ff" stroke-width="1.6"/>
-    <circle cx="1096" cy="74" r="2.2" fill="#58a6ff"/>
+    <line x1="0" y1="36" x2="402" y2="36" stroke="#182232" stroke-width="1"/>
+
+    <!-- Legend -->
+    <line x1="20" y1="53" x2="34" y2="53" stroke="#60A5FA" stroke-width="2" stroke-linecap="round"/>
+    <text x="40" y="56.5" class="mono" font-size="10" fill="#94A3B8">loss (L_ce)</text>
+
+    <line x1="126" y1="53" x2="140" y2="53" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <text x="146" y="56.5" class="mono" font-size="10" fill="#94A3B8">val_acc</text>
+
+    <text x="308" y="56.5" class="mono" font-size="10" fill="#475569">epochs: 120</text>
+
+    <!-- Chart Plot Area (x: 42..382, y: 68..164) -->
+    <!-- Horizontal Grid Lines & Y-Axis Labels -->
+    <text x="16" y="73" class="mono" font-size="9.5" fill="#475569">2.4</text>
+    <line x1="42" y1="70" x2="382" y2="70" stroke="#161f2e" stroke-width="1"/>
+
+    <text x="16" y="104" class="mono" font-size="9.5" fill="#475569">1.6</text>
+    <line x1="42" y1="101" x2="382" y2="101" stroke="#161f2e" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <text x="16" y="135" class="mono" font-size="9.5" fill="#475569">0.8</text>
+    <line x1="42" y1="132" x2="382" y2="132" stroke="#161f2e" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <text x="16" y="166" class="mono" font-size="9.5" fill="#475569">0.0</text>
+    <line x1="42" y1="163" x2="382" y2="163" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Validation Accuracy Area & Curve (Emerald #34D399, climbing asymptotically) -->
+    <path d="M 42 154 C 76 132, 108 104, 152 91 C 198 80, 256 76, 382 74 L 382 163 L 42 163 Z" fill="url(#accArea)"/>
+    <path d="M 42 154 C 76 132, 108 104, 152 91 C 198 80, 256 76, 382 74" stroke="#34D399" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+    <!-- Training Loss Area & Curve (Ice Blue #60A5FA, exponential decay with realistic mini-steps) -->
+    <path d="M 42 74 C 68 98, 94 124, 134 139 C 176 151, 244 157, 382 159 L 382 163 L 42 163 Z" fill="url(#lossArea)"/>
+    <path d="M 42 74 C 68 98, 94 124, 134 139 C 176 151, 244 157, 382 159" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+
+    <!-- Subtle Animated Evaluation Sweep Point along Loss Curve -->
+    <circle r="3.2" fill="#60A5FA">
+      <animateMotion dur="5.5s" repeatCount="indefinite" path="M 42 74 C 68 98, 94 124, 134 139 C 176 151, 244 157, 382 159"/>
+    </circle>
+
+    <!-- Terminal Endpoint Markers -->
+    <circle cx="382" cy="74" r="3.5" fill="#0b101a" stroke="#34D399" stroke-width="2"/>
+    <circle cx="382" cy="159" r="3.5" fill="#0b101a" stroke="#60A5FA" stroke-width="2"/>
+
+    <!-- Bottom Telemetry Readout Strip -->
+    <line x1="0" y1="180" x2="402" y2="180" stroke="#182232" stroke-width="1"/>
+
+    <text x="18" y="198" class="mono" font-size="9.5" fill="#64748B">TRAIN_LOSS</text>
+    <text x="18" y="214" class="mono" font-size="12" font-weight="700" fill="#60A5FA">0.0418</text>
+
+    <line x1="134" y1="186" x2="134" y2="218" stroke="#182232" stroke-width="1"/>
+    <text x="150" y="198" class="mono" font-size="9.5" fill="#64748B">VAL_ACCURACY</text>
+    <text x="150" y="214" class="mono" font-size="12" font-weight="700" fill="#34D399">97.84%</text>
+
+    <line x1="274" y1="186" x2="274" y2="218" stroke="#182232" stroke-width="1"/>
+    <text x="290" y="198" class="mono" font-size="9.5" fill="#64748B">GRAD_NORM</text>
+    <text x="290" y="214" class="mono" font-size="12" font-weight="700" fill="#E2E8F0">0.192</text>
   </g>
 </svg>

@@ -1,37 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="176" viewBox="0 0 560 176" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="198" viewBox="0 0 560 198" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="560" y2="198" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d14"/>
+      <stop offset="100%" stop-color="#0e1523"/>
+    </linearGradient>
+    <linearGradient id="spec" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#6EE7B7" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0%" cy="0%" r="55%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
   </style>
 
-  <rect width="560" height="176" rx="10" fill="#0d1117"/>
-  <rect x="0.6" y="0.6" width="558.8" height="174.8" rx="9.4" stroke="#21262d" stroke-width="1.2"/>
+  <rect width="560" height="198" rx="12" fill="url(#bg)"/>
+  <rect width="560" height="198" rx="12" fill="url(#glow)"/>
+  <rect x="0.6" y="0.6" width="558.8" height="196.8" rx="11.4" stroke="#1e283a" stroke-width="1.2"/>
+  <line x1="20" y1="1" x2="540" y2="1" stroke="url(#spec)" stroke-width="1.2"/>
 
-  <g transform="translate(20, 20)" fill="#7d8590">
-    <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>
+  <!-- 34x34 Activity Pulse / Control Signal Icon -->
+  <rect x="22" y="20" width="34" height="34" rx="8" fill="#0d231f" stroke="#19443a" stroke-width="1"/>
+  <g transform="translate(31, 29)" stroke="#34D399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <polyline points="1,9 4.5,9 6.8,2.5 10,13.5 12.2,9 15,9"/>
   </g>
 
-  <text x="44" y="33" class="sans" font-size="15" font-weight="600" fill="#58a6ff">XtraFlow</text>
+  <text x="68" y="34" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">XtraFlow</text>
+  <text x="68" y="50" class="mono" font-size="10.8" fill="#34D399">Max-Pressure Traffic Control &amp; YOLO Sensing</text>
 
-  <rect x="488" y="18" width="52" height="20" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
-  <text x="498" y="32" class="sans" font-size="11" font-weight="500" fill="#7d8590">Public</text>
+  <rect x="442" y="22" width="96" height="24" rx="7" fill="#0f1726" stroke="#1f2d44" stroke-width="1"/>
+  <text x="454" y="38" class="mono" font-size="10.8" font-weight="600" fill="#CBD5E1">YOLO · RL</text>
 
-  <text x="20" y="64" class="sans" font-size="13" fill="#8b949e">Adaptive fuel-weighted traffic signal control in SUMO — lane</text>
-  <text x="20" y="84" class="sans" font-size="13" fill="#8b949e">pressure weighted by vehicle idle-fuel class, reproducible</text>
-  <text x="20" y="104" class="sans" font-size="13" fill="#8b949e">locked benchmarks, and a YOLO CCTV sensing feasibility demo.</text>
+  <text x="22" y="80" class="sans" font-size="12.8" fill="#94A3B8">Fuel-weighted max-pressure traffic signal controller in SUMO —</text>
+  <text x="22" y="99" class="sans" font-size="12.8" fill="#94A3B8">weighting phase pressure by vehicle idle-fuel burn class with</text>
+  <text x="22" y="118" class="sans" font-size="12.8" fill="#94A3B8">locked reproducible benchmarks and a YOLO CCTV demo.</text>
 
-  <circle cx="26" cy="145" r="5.5" fill="#3572A5"/>
-  <text x="38" y="149" class="sans" font-size="12" fill="#8b949e">Python</text>
+  <line x1="22" y1="142" x2="538" y2="142" stroke="#172133" stroke-width="1"/>
 
-  <g transform="translate(274, 134)">
-    <rect x="0" y="0" width="98" height="22" rx="11" fill="#121d2f"/>
-    <text x="12" y="15" class="sans" font-size="11" font-weight="500" fill="#58a6ff">max-pressure</text>
+  <circle cx="28" cy="168" r="5" fill="#3572A5"/>
+  <text x="40" y="172" class="sans" font-size="12" font-weight="500" fill="#CBD5E1">Python</text>
 
-    <rect x="104" y="0" width="52" height="22" rx="11" fill="#121d2f"/>
-    <text x="116" y="15" class="sans" font-size="11" font-weight="500" fill="#58a6ff">yolo</text>
+  <g transform="translate(98, 157)">
+    <rect x="0" y="0" width="102" height="22" rx="5" fill="#101827" stroke="#1e2b40" stroke-width="1"/>
+    <text x="10" y="14.5" class="mono" font-size="10.2" fill="#94A3B8">max-pressure</text>
 
-    <rect x="162" y="0" width="104" height="22" rx="11" fill="#121d2f"/>
-    <text x="174" y="15" class="sans" font-size="11" font-weight="500" fill="#58a6ff">traffic-control</text>
+    <rect x="110" y="0" width="54" height="22" rx="5" fill="#101827" stroke="#1e2b40" stroke-width="1"/>
+    <text x="121" y="14.5" class="mono" font-size="10.2" fill="#94A3B8">yolo</text>
+
+    <rect x="172" y="0" width="56" height="22" rx="5" fill="#101827" stroke="#1e2b40" stroke-width="1"/>
+    <text x="183" y="14.5" class="mono" font-size="10.2" fill="#94A3B8">sumo</text>
   </g>
+
+  <text x="524" y="173" class="sans" font-size="13.5" fill="#34D399">↗</text>
 </svg>
