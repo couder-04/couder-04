@@ -5,7 +5,7 @@
 
   <br /><br />
 
-  <a href="https://drive.google.com/file/d/1MuhtE_xj91girpND1E-4irTtFCXWe4mS/view?usp=share_link"><img src="assets/btn-resume.svg" height="36" alt="Resume / CV" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/parth-tomar-88b648298/"><img src="assets/btn-linkedin.svg" height="36" alt="LinkedIn — Parth Tomar" /></a>&nbsp;&nbsp;<a href="https://codeforces.com/profile/couder"><img src="assets/btn-codeforces.svg" height="36" alt="Codeforces — couder" /></a>&nbsp;&nbsp;<a href="https://github.com/couder-04?tab=repositories"><img src="assets/btn-repos.svg" height="36" alt="35+ Repositories" /></a>
+  <a href="https://drive.google.com/file/d/1YVgRysO-1A9xkLi3WpDnNoOQrYjPOfuO/view?usp=sharing"><img src="assets/btn-resume.svg" height="36" alt="Resume / CV" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/parth-tomar-88b648298/"><img src="assets/btn-linkedin.svg" height="36" alt="LinkedIn — Parth Tomar" /></a>&nbsp;&nbsp;<a href="https://codeforces.com/profile/couder"><img src="assets/btn-codeforces.svg" height="36" alt="Codeforces — couder" /></a>&nbsp;&nbsp;<a href="https://github.com/couder-04?tab=repositories"><img src="assets/btn-repos.svg" height="36" alt="35+ Repositories" /></a>
 </div>
 
 <br />
