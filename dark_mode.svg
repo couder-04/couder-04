@@ -92,9 +92,9 @@
 
   <!-- Neofetch ANSI Swatch Row 1 (Muted Dark Tones) -->
   <g transform="translate(42, 600)">
-    <rect x="0"   y="0" width="38" height="14" rx="3" fill="#161f2e"/>
-    <rect x="44"  y="0" width="38" height="14" rx="3" fill="#1e3a5f"/>
-    <rect x="88"  y="0" width="38" height="14" rx="3" fill="#134e4a"/>
+    <rect x="0" y="0" width="38" height="14" rx="3" fill="#161f2e"/>
+    <rect x="44" y="0" width="38" height="14" rx="3" fill="#1e3a5f"/>
+    <rect x="88" y="0" width="38" height="14" rx="3" fill="#134e4a"/>
     <rect x="132" y="0" width="38" height="14" rx="3" fill="#1e293b"/>
     <rect x="176" y="0" width="38" height="14" rx="3" fill="#1d4ed8"/>
     <rect x="220" y="0" width="38" height="14" rx="3" fill="#312e81"/>
@@ -102,9 +102,9 @@
     <rect x="308" y="0" width="38" height="14" rx="3" fill="#475569"/>
 
     <!-- Neofetch ANSI Swatch Row 2 (Bright Highlight Tones) -->
-    <rect x="0"   y="19" width="38" height="14" rx="3" fill="#334155"/>
-    <rect x="44"  y="19" width="38" height="14" rx="3" fill="#38BDF8"/>
-    <rect x="88"  y="19" width="38" height="14" rx="3" fill="#34D399"/>
+    <rect x="0" y="19" width="38" height="14" rx="3" fill="#334155"/>
+    <rect x="44" y="19" width="38" height="14" rx="3" fill="#38BDF8"/>
+    <rect x="88" y="19" width="38" height="14" rx="3" fill="#34D399"/>
     <rect x="132" y="19" width="38" height="14" rx="3" fill="#64748B"/>
     <rect x="176" y="19" width="38" height="14" rx="3" fill="#60A5FA"/>
     <rect x="220" y="19" width="38" height="14" rx="3" fill="#818CF8"/>
@@ -126,7 +126,7 @@
       <tspan class="key">OS</tspan><tspan class="sep">: ..................... </tspan><tspan class="val" id="os_data">macOS, Linux (arm64 / x86_64)</tspan>
     </text>
     <text x="500" y="136" font-size="13.5">
-      <tspan class="key">Uptime</tspan><tspan class="sep">: ................. </tspan><tspan id="uptime_data" class="val">20 years, 0 months, 13 days</tspan><tspan id="uptime_data_dots" class="sep"></tspan>
+      <tspan class="key">Uptime</tspan><tspan class="sep">: ................. </tspan><tspan id="uptime_data" class="val">20 years, 0 months, 17 days</tspan><tspan id="uptime_data_dots" class="sep"></tspan>
     </text>
     <text x="500" y="160" font-size="13.5">
       <tspan class="key">Host</tspan><tspan class="sep">: ................... </tspan><tspan class="val" id="host_data">Indian Institute of Technology Patna</tspan>
@@ -178,13 +178,13 @@
     <line x1="512" y1="538" x2="1098" y2="538" stroke="#192334" stroke-width="1"/>
 
     <text x="514" y="564" font-size="13.5">
-      <tspan class="key">Repos</tspan><tspan class="sep">: .... </tspan><tspan id="repo_data" class="val">35</tspan><tspan class="sep"> {Contributed: </tspan><tspan id="contrib_data" class="val">35</tspan><tspan class="sep">}</tspan><tspan id="contrib_data_dots" class="sep"></tspan><tspan class="sep">  |  </tspan><tspan class="key">Stars</tspan><tspan class="sep">: ....... </tspan><tspan id="star_data" class="val">21</tspan>
+      <tspan class="key">Repos</tspan><tspan class="sep">: .... </tspan><tspan id="repo_data" class="val">35</tspan><tspan class="sep"> {Contributed: </tspan><tspan id="contrib_data" class="val">36</tspan><tspan class="sep">}</tspan><tspan id="contrib_data_dots" class="sep"></tspan><tspan class="sep">  |  </tspan><tspan class="key">Stars</tspan><tspan class="sep">: ....... </tspan><tspan id="star_data" class="val">23</tspan>
     </text>
     <text x="514" y="590" font-size="13.5">
-      <tspan class="key">Commits</tspan><tspan class="sep">: .............. </tspan><tspan id="commit_data" class="val">336</tspan><tspan class="sep">  |  </tspan><tspan class="key">Followers</tspan><tspan class="sep">: ....... </tspan><tspan id="follower_data" class="val">24</tspan>
+      <tspan class="key">Commits</tspan><tspan class="sep">: .............. </tspan><tspan id="commit_data" class="val">360</tspan><tspan class="sep">  |  </tspan><tspan class="key">Followers</tspan><tspan class="sep">: ....... </tspan><tspan id="follower_data" class="val">24</tspan>
     </text>
     <text x="514" y="620" font-size="13.5">
-      <tspan class="key">Lines of Code</tspan><tspan class="sep">: ........ </tspan><tspan id="loc_data" class="val">1,135,404</tspan><tspan class="sep"> ( +</tspan><tspan id="loc_add" class="val" fill="#34D399">2,144,981</tspan><tspan class="sep"> / -</tspan><tspan id="loc_del" class="val" fill="#F87171">1,009,577</tspan><tspan class="sep"> )</tspan>
+      <tspan class="key">Lines of Code</tspan><tspan class="sep">: ........ </tspan><tspan id="loc_data" class="val">1,157,310</tspan><tspan class="sep"> ( +</tspan><tspan id="loc_add" class="val" fill="#34D399">2,168,613</tspan><tspan class="sep"> / -</tspan><tspan id="loc_del" class="val" fill="#F87171">1,011,303</tspan><tspan class="sep"> )</tspan>
     </text>
   </g>
 </svg>
