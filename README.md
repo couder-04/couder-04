@@ -23,11 +23,11 @@ Lately I've been splitting time between **CortexCPP** (my C++ deep learning libr
 ### Recently pushed
 
 <!-- recent:start -->
+- [couder-04.github.io](https://github.com/couder-04/couder-04.github.io) — personal site · trains neural nets, builds things from scratch <sub>JavaScript · Dec 21, 2026</sub>
 - [truthvis](https://github.com/couder-04/truthvis) <sub>Python · Dec 05, 2026</sub>
 - [CortexCPP](https://github.com/couder-04/CortexCPP) — A modular deep learning framework in C++ featuring a custom tensor runtime, dynamic... <sub>C++ · Nov 29, 2026</sub>
 - [CrossFlow](https://github.com/couder-04/CrossFlow) — City-scale traffic intelligence: ANPR sensing, flow analytics and fuel-aware adaptive... <sub>Python · Nov 27, 2026</sub>
 - [AMU_EMU](https://github.com/couder-04/AMU_EMU) — Two-pass assembler and cycle-accurate emulator for the custom processor, written in... <sub>HTML · Nov 27, 2026</sub>
-- [ai-ml-playground](https://github.com/couder-04/ai-ml-playground) — Interactive AI/ML learning playground (Streamlit) — classical ML → CV → GenAI → tooling <sub>Jupyter Notebook · Oct 19, 2026</sub>
 <!-- recent:end -->
 
 <sub>↑ updated daily by a small script in this repo</sub>

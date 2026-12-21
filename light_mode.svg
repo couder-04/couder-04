@@ -152,13 +152,13 @@
     <line x1="512" y1="538" x2="1098" y2="538" stroke="#e2e8f0" stroke-width="1"/>
 
     <text x="514" y="564" font-size="13.5">
-      <tspan class="key">Repos</tspan><tspan class="sep">: .... </tspan><tspan id="repo_data" class="val">35</tspan><tspan class="sep"> {Contributed: </tspan><tspan id="contrib_data" class="val">36</tspan><tspan class="sep">}</tspan><tspan id="contrib_data_dots" class="sep"></tspan><tspan class="sep">  |  </tspan><tspan class="key">Stars</tspan><tspan class="sep">: ....... </tspan><tspan id="star_data" class="val">23</tspan>
+      <tspan class="key">Repos</tspan><tspan class="sep">: .... </tspan><tspan id="repo_data" class="val">36</tspan><tspan class="sep"> {Contributed: </tspan><tspan id="contrib_data" class="val">37</tspan><tspan class="sep">}</tspan><tspan id="contrib_data_dots" class="sep"></tspan><tspan class="sep">  |  </tspan><tspan class="key">Stars</tspan><tspan class="sep">: ....... </tspan><tspan id="star_data" class="val">23</tspan>
     </text>
     <text x="514" y="590" font-size="13.5">
-      <tspan class="key">Commits</tspan><tspan class="sep">: .............. </tspan><tspan id="commit_data" class="val">360</tspan><tspan class="sep">  |  </tspan><tspan class="key">Followers</tspan><tspan class="sep">: ....... </tspan><tspan id="follower_data" class="val">24</tspan>
+      <tspan class="key">Commits</tspan><tspan class="sep">: .............. </tspan><tspan id="commit_data" class="val">362</tspan><tspan class="sep">  |  </tspan><tspan class="key">Followers</tspan><tspan class="sep">: ....... </tspan><tspan id="follower_data" class="val">24</tspan>
     </text>
     <text x="514" y="620" font-size="13.5">
-      <tspan class="key">Lines of Code</tspan><tspan class="sep">: ........ </tspan><tspan id="loc_data" class="val">1,157,310</tspan><tspan class="sep"> ( +</tspan><tspan id="loc_add" class="val" fill="#059669">2,168,613</tspan><tspan class="sep"> / -</tspan><tspan id="loc_del" class="val" fill="#dc2626">1,011,303</tspan><tspan class="sep"> )</tspan>
+      <tspan class="key">Lines of Code</tspan><tspan class="sep">: ........ </tspan><tspan id="loc_data" class="val">1,158,379</tspan><tspan class="sep"> ( +</tspan><tspan id="loc_add" class="val" fill="#059669">2,169,682</tspan><tspan class="sep"> / -</tspan><tspan id="loc_del" class="val" fill="#dc2626">1,011,303</tspan><tspan class="sep"> )</tspan>
     </text>
   </g>
 </svg>
