@@ -32,7 +32,34 @@ Lately I've been splitting time between **CortexCPP** (my C++ deep learning libr
 
 <sub>↑ updated daily by a small script in this repo</sub>
 
+### A few things in motion
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/couder-04/XtraFlow"><img src="assets/demos/xtraflow.gif" alt="XtraFlow demo" /></a>
+      <br /><sub><b>XtraFlow</b> — same traffic, fixed timer vs. fuel-weighted signals. Less idling on the right.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/couder-04/mario-game"><img src="assets/demos/mario.gif" alt="mario-game neuroevolution" /></a>
+      <br /><sub><b>mario-game</b> — 10 agents per generation, this is around gen 354. Most of them still die early.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/couder-04/CrossSight"><img src="assets/demos/crosssight.jpg" alt="CrossSight dashboard" /></a>
+      <br /><sub><b>CrossSight</b> — live view of the control-room dashboard: camera health, plate reads, alerts.</sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/couder-04/NeuroSketch"><img src="assets/demos/neurosketch.png" alt="NeuroSketch canvas" width="62%" /></a>
+      <br /><sub><b>NeuroSketch</b> — draw a digit, a NumPy-only net guesses it (97.6% on MNIST test).</sub>
+    </td>
+  </tr>
+</table>
+
 ### Projects
+
+<a href="https://github.com/couder-04/CortexCPP"><img src="https://raw.githubusercontent.com/couder-04/CortexCPP/main/assets/logo/cortexcpp-social-preview.png" alt="CortexCPP" width="420" /></a>
 
 **From scratch / systems**
 
@@ -70,10 +97,18 @@ Lately I've been splitting time between **CortexCPP** (my C++ deep learning libr
 
 ### Stack
 
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,cpp,ts,postgres,pytorch,opencv,fastapi,nextjs,docker,linux,git&theme=dark" alt="stack icons" /></a>
+
 - **Languages:** Python, C++, TypeScript, SQL
 - **ML & Vision:** PyTorch, NumPy, OpenCV, YOLO, Hugging Face
 - **Backend & Sim:** FastAPI, Next.js, ClickHouse, PostGIS, SUMO, Docker
 
 <br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/couder-04/couder-04/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/couder-04/couder-04/output/snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/couder-04/couder-04/output/snake.svg" />
+</picture>
 
 If something here is broken or you want to talk about any of it, open an issue on the repo or reach me on LinkedIn.
