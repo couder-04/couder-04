@@ -4,111 +4,80 @@ CS undergrad at IIT Patna. I like training neural nets, but I like it more when 
 
 Lately I've been splitting time between **CortexCPP** (my C++ deep learning library) and **truthvis** (poking at why vision-language models make things up).
 
-[Resume](https://drive.google.com/file/d/1YVgRysO-1A9xkLi3WpDnNoOQrYjPOfuO/view?usp=sharing) · [LinkedIn](https://www.linkedin.com/in/parth-tomar-88b648298/) · [Codeforces](https://codeforces.com/profile/couder)
+<p>
+  <a href="https://couder-04.github.io"><img src="assets/btn-portfolio.svg" alt="Portfolio · couder-04.github.io" height="34" /></a>&nbsp;
+  <a href="https://drive.google.com/file/d/1YVgRysO-1A9xkLi3WpDnNoOQrYjPOfuO/view?usp=sharing"><img src="assets/btn-resume.svg" alt="Resume / CV" height="34" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/parth-tomar-88b648298/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="34" /></a>&nbsp;
+  <a href="https://codeforces.com/profile/couder"><img src="assets/btn-codeforces.svg" alt="Codeforces" height="34" /></a>
+</p>
 
-<br />
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="parth@couder-04" src="dark_mode.svg" width="100%" />
-</picture>
-
-### What I'm working on
-
-- Getting CortexCPP's CNN training to be less slow (and adding more layers than just the basics)
-- Building a proper eval set for truthvis so the hallucination numbers actually mean something
-- Codeforces, on and off — mostly off during exams
-
-### Recently pushed
-
-<!-- recent:start -->
-- [couder-04.github.io](https://github.com/couder-04/couder-04.github.io) — personal site · trains neural nets, builds things from scratch <sub>JavaScript · Dec 21, 2026</sub>
-- [truthvis](https://github.com/couder-04/truthvis) <sub>Python · Dec 05, 2026</sub>
-- [CortexCPP](https://github.com/couder-04/CortexCPP) — A modular deep learning framework in C++ featuring a custom tensor runtime, dynamic... <sub>C++ · Nov 29, 2026</sub>
-- [CrossFlow](https://github.com/couder-04/CrossFlow) — City-scale traffic intelligence: ANPR sensing, flow analytics and fuel-aware adaptive... <sub>Python · Nov 27, 2026</sub>
-- [AMU_EMU](https://github.com/couder-04/AMU_EMU) — Two-pass assembler and cycle-accurate emulator for the custom processor, written in... <sub>HTML · Nov 27, 2026</sub>
-<!-- recent:end -->
-
-<sub>↑ updated daily by a small script in this repo</sub>
-
-### A few things in motion
+### In Motion
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/couder-04/XtraFlow"><img src="assets/demos/xtraflow.gif" alt="XtraFlow demo" /></a>
-      <br /><sub><b>XtraFlow</b> — same traffic, fixed timer vs. fuel-weighted signals. Less idling on the right.</sub>
+      <a href="https://github.com/couder-04/XtraFlow"><img src="assets/demos/xtraflow.gif" alt="XtraFlow demo" width="100%" /></a>
+      <sub><b><a href="https://github.com/couder-04/XtraFlow">XtraFlow</a></b> · fixed timer vs. fuel-weighted signals in SUMO</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/couder-04/mario-game"><img src="assets/demos/mario.gif" alt="mario-game neuroevolution" /></a>
-      <br /><sub><b>mario-game</b> — 10 agents per generation, this is around gen 354. Most of them still die early.</sub>
+      <a href="https://github.com/couder-04/mario-game"><img src="assets/demos/mario.gif" alt="mario-game neuroevolution" width="100%" /></a>
+      <sub><b><a href="https://github.com/couder-04/mario-game">mario-game</a></b> · neuroevolution agents (gen 354, zero backprop)</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/couder-04/CrossSight"><img src="assets/demos/crosssight.jpg" alt="CrossSight dashboard" /></a>
-      <br /><sub><b>CrossSight</b> — live view of the control-room dashboard: camera health, plate reads, alerts.</sub>
+      <a href="https://github.com/couder-04/CortexCPP"><img src="https://raw.githubusercontent.com/couder-04/CortexCPP/main/assets/logo/cortexcpp-social-preview.png" alt="CortexCPP" width="100%" /></a>
+      <sub><b><a href="https://github.com/couder-04/CortexCPP">CortexCPP</a></b> · tensor runtime &amp; CNN training in stdlib-only C++17</sub>
     </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/couder-04/NeuroSketch"><img src="assets/demos/neurosketch.png" alt="NeuroSketch canvas" width="62%" /></a>
-      <br /><sub><b>NeuroSketch</b> — draw a digit, a NumPy-only net guesses it (97.6% on MNIST test).</sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/couder-04/CrossSight"><img src="assets/demos/crosssight.jpg" alt="CrossSight dashboard" width="100%" /></a>
+      <sub><b><a href="https://github.com/couder-04/CrossSight">CrossSight</a></b> · Indian plate ANPR, trajectories &amp; GIS control room</sub>
     </td>
   </tr>
 </table>
 
-### Projects
+### Selected Builds
 
-<a href="https://github.com/couder-04/CortexCPP"><img src="https://raw.githubusercontent.com/couder-04/CortexCPP/main/assets/logo/cortexcpp-social-preview.png" alt="CortexCPP" width="420" /></a>
+| Repo | Focus | Stack |
+| :--- | :--- | :--- |
+| **[CortexCPP](https://github.com/couder-04/CortexCPP)** | Deep learning engine & CNN training | `C++17` `Tensors` `Autograd` |
+| **[CrossSight](https://github.com/couder-04/CrossSight)** | City-scale ANPR & camera trajectories | `YOLO` `ClickHouse` `PostGIS` |
+| **[CrossFlow](https://github.com/couder-04/CrossFlow)** · **[XtraFlow](https://github.com/couder-04/XtraFlow)** | Fuel-weighted adaptive traffic signals | `SUMO` `YOLO` `FastAPI` |
+| **[truthvis](https://github.com/couder-04/truthvis)** | Scene-graph VLM hallucination harness | `PyTorch` `VLMs` `Evals` |
+| **[AMU_EMU](https://github.com/couder-04/AMU_EMU)** | Two-pass assembler & CPU emulator | `C++11` `Custom ISA` |
+| **[circuit-vault](https://github.com/couder-04/circuit-vault)** | Git-backed Logisim `.circ` CLI & gen | `Python` `CLI` `Git` |
+| **[NeuralAuth](https://github.com/couder-04/NeuralAuth)** | Multi-task risk & behavioral biometrics | `PyTorch` `XAI` |
 
-**From scratch / systems**
+<p>
+  <sub><b>Lab &amp; benchmarks →</b></sub><br />
+  <a href="https://github.com/couder-04/NeuroSketch"><img src="https://img.shields.io/badge/NeuroSketch-NumPy_MNIST-1b2232?style=flat-square&logo=numpy&logoColor=34D399" alt="NeuroSketch" /></a>
+  <a href="https://github.com/couder-04/VisionBench"><img src="https://img.shields.io/badge/VisionBench-6_Archs_→_ViT-1b2232?style=flat-square&logo=pytorch&logoColor=60A5FA" alt="VisionBench" /></a>
+  <a href="https://github.com/couder-04/Mono3DBench"><img src="https://img.shields.io/badge/Mono3DBench-3D_Cuboids-1b2232?style=flat-square" alt="Mono3DBench" /></a>
+  <a href="https://github.com/couder-04/Hello-FOSS-26_ModelShrinker"><img src="https://img.shields.io/badge/ModelShrinker-Prune_+_Quant-1b2232?style=flat-square" alt="ModelShrinker" /></a>
+  <a href="https://github.com/couder-04/GeoVision"><img src="https://img.shields.io/badge/GeoVision-Satellite_CV-1b2232?style=flat-square" alt="GeoVision" /></a>
+  <a href="https://github.com/couder-04/TranscriptMind"><img src="https://img.shields.io/badge/TranscriptMind-NLP_Summ-1b2232?style=flat-square" alt="TranscriptMind" /></a>
+  <a href="https://github.com/couder-04/RepoRelic"><img src="https://img.shields.io/badge/RepoRelic-Arch_Analyzer-1b2232?style=flat-square" alt="RepoRelic" /></a>
+  <a href="https://github.com/couder-04/UNIHELP"><img src="https://img.shields.io/badge/UNIHELP-A2A_Agents-1b2232?style=flat-square" alt="UNIHELP" /></a>
+  <a href="https://couder-04.github.io#lab"><img src="https://img.shields.io/badge/explore_all_→-couder--04.github.io-0d2922?style=flat-square" alt="All projects" /></a>
+</p>
 
-- **[CortexCPP](https://github.com/couder-04/CortexCPP)** — deep learning library in C++17. Own tensor runtime, shape inference, model validation, and end-to-end CNN training. `C++`
-- **[AMU_EMU](https://github.com/couder-04/AMU_EMU)** — two-pass assembler + cycle-accurate emulator for a custom ISA, no dependencies. `C++11`
-- **[circuit-vault](https://github.com/couder-04/circuit-vault)** — CLI to version and lock Logisim `.circ` circuits, with Git sync and generate-from-prompt. Made it because I kept breaking my lab circuits. `Python`
+### Stack & Activity
 
-**Vision & ML**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Cts%2Cpostgres%2Csqlite%2Cpytorch%2Copencv%2Csklearn%2Cfastapi%2Cnextjs%2Cdocker%2Clinux%2Cgit&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Cts%2Cpostgres%2Csqlite%2Cpytorch%2Copencv%2Csklearn%2Cfastapi%2Cnextjs%2Cdocker%2Clinux%2Cgit&theme=light" />
+  <img alt="stack icons" src="https://skillicons.dev/icons?i=py,cpp,ts,postgres,sqlite,pytorch,opencv,sklearn,fastapi,nextjs,docker,linux,git&theme=dark" />
+</picture>
 
-- **[CrossSight](https://github.com/couder-04/CrossSight)** — ANPR for Indian number plates: plate OCR, trajectory reconstruction across cameras, and a map dashboard. `YOLO` `PostGIS` `Next.js`
-- **[CrossFlow](https://github.com/couder-04/CrossFlow)** & **[XtraFlow](https://github.com/couder-04/XtraFlow)** — traffic signals that weigh queues by idle fuel burn instead of just car count, tested in SUMO. `SUMO` `YOLO`
-- **[truthvis](https://github.com/couder-04/truthvis)** — scene-graph harness to check what a VLM claims against what's actually in the image. `PyTorch`
-- **[NeuralAuth](https://github.com/couder-04/NeuralAuth)** — multi-task model for transaction risk scoring and behavioral authentication. `PyTorch`
-- **[nemo](https://github.com/couder-04/nemo)** — local memory engine that answers with sources, built on SQLite FTS5. `SQLite`
-
-<details>
-<summary>Smaller experiments & benchmarks</summary>
-
-<br />
-
-- **[VisionBench](https://github.com/couder-04/VisionBench)** — cat vs dog, six ways: Logistic Regression → SVM → CNN → ResNet-34 → EfficientNet → ViT.
-- **[NeuroSketch](https://github.com/couder-04/NeuroSketch)** — MNIST with nothing but NumPy, plus a canvas to draw digits on.
-- **[Next_token_predictor_RNN](https://github.com/couder-04/Next_token_predictor_RNN)** — a vanilla RNN, written by hand.
-- **[mario-game](https://github.com/couder-04/mario-game)** — Mario played by networks that evolve, no backprop.
-- **[Mono3DBench](https://github.com/couder-04/Mono3DBench)** — monocular 3D detection models vs. a plain geometric cuboid estimate.
-- **[ModelShrinker](https://github.com/couder-04/Hello-FOSS-26_ModelShrinker)** — PyTorch pruning + quantization with latency/FLOPs targets.
-- **[GeoVision](https://github.com/couder-04/GeoVision)** — satellite imagery land-use classification and change detection.
-- **[TranscriptMind](https://github.com/couder-04/TranscriptMind)** — comparing TextRank, BART, PEGASUS and T5 on long transcripts.
-- **[ai-ml-playground](https://github.com/couder-04/ai-ml-playground)** — Streamlit notes-to-self, from classical ML up to GenAI.
-- **[UNIHELP](https://github.com/couder-04/UNIHELP)** — agent-based campus helpdesk, config-driven for multiple campuses.
-- **[RepoRelic](https://github.com/couder-04/RepoRelic)** — analyzes a repo's architecture and dependencies.
-- **[Drive_auth_edge](https://github.com/couder-04/Drive_auth_edge)** — offline transaction signing for in-car payments.
-
-</details>
-
-### Stack
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,cpp,ts,postgres,pytorch,opencv,fastapi,nextjs,docker,linux,git&theme=dark" alt="stack icons" /></a>
-
-- **Languages:** Python, C++, TypeScript, SQL
-- **ML & Vision:** PyTorch, NumPy, OpenCV, YOLO, Hugging Face
-- **Backend & Sim:** FastAPI, Next.js, ClickHouse, PostGIS, SUMO, Docker
-
-<br />
+<sub><b>Recently pushed</b> (auto-updated)</sub>
+<!-- recent:start -->
+<p><a href="https://github.com/couder-04/couder-04.github.io"><img src="https://img.shields.io/badge/couder--04.github.io-JavaScript-F7DF1E?style=flat-square&labelColor=141925" alt="couder-04.github.io" /></a> <a href="https://github.com/couder-04/truthvis"><img src="https://img.shields.io/badge/truthvis-Python-3776AB?style=flat-square&labelColor=141925" alt="truthvis" /></a> <a href="https://github.com/couder-04/CortexCPP"><img src="https://img.shields.io/badge/CortexCPP-C%2B%2B-00599C?style=flat-square&labelColor=141925" alt="CortexCPP" /></a> <a href="https://github.com/couder-04/CrossFlow"><img src="https://img.shields.io/badge/CrossFlow-Python-3776AB?style=flat-square&labelColor=141925" alt="CrossFlow" /></a> <a href="https://github.com/couder-04/AMU_EMU"><img src="https://img.shields.io/badge/AMU__EMU-HTML-E34F26?style=flat-square&labelColor=141925" alt="AMU_EMU" /></a></p>
+<!-- recent:end -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/couder-04/couder-04/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/couder-04/couder-04/output/snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/couder-04/couder-04/output/snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/couder-04/couder-04/output/snake.svg" width="100%" />
 </picture>
-
-If something here is broken or you want to talk about any of it, open an issue on the repo or reach me on LinkedIn.
