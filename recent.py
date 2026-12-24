@@ -1,5 +1,5 @@
 """Fill the <!-- recent:start --> ... <!-- recent:end --> block in README.md
-with chunky cartoon pop badges for the most recently pushed public repos."""
+with editorial cel-ink badges for the most recently pushed public repos."""
 
 import json
 import os
@@ -13,13 +13,13 @@ SKIP = {USER}
 COUNT = 5
 
 LANG_COLORS = {
-    "Python": "38BDF8",
-    "C++": "FF6B4A",
-    "TypeScript": "C084FC",
-    "JavaScript": "FACC15",
-    "Jupyter Notebook": "FB923C",
-    "HTML": "FB7185",
-    "PLpgSQL": "34D399",
+    "Python": "F4F1EA",
+    "C++": "E04826",
+    "TypeScript": "1D4ED8",
+    "JavaScript": "E04826",
+    "Jupyter Notebook": "F4F1EA",
+    "HTML": "E04826",
+    "PLpgSQL": "0F766E",
 }
 
 
@@ -39,10 +39,10 @@ def build_badges(repos):
             continue
         name = repo["name"]
         lang = repo.get("language") or "repo"
-        color = LANG_COLORS.get(lang, "34D399")
+        color = LANG_COLORS.get(lang, "F4F1EA")
         label = urllib.parse.quote(name.replace("-", "--").replace("_", "__"))
         msg = urllib.parse.quote(lang.replace("-", "--").replace("_", "__"))
-        badge = f"https://img.shields.io/badge/{label}-{msg}-{color}?style=for-the-badge&labelColor=14161F"
+        badge = f"https://img.shields.io/badge/{label}-{msg}-{color}?style=flat-square&labelColor=12141A"
         pills.append(f'<a href="{repo["html_url"]}"><img src="{badge}" alt="{name}" /></a>')
         if len(pills) == COUNT:
             break

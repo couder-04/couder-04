@@ -1,19 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="232" height="42" viewBox="0 0 232 42" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="38" viewBox="0 0 218 38" fill="none">
   <style>
-    .toon { font-family: 'Arial Rounded MT Bold', 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif; font-weight: 800; }
-    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; font-weight: 800; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; font-weight: 700; }
   </style>
-  <rect x="5" y="5" width="224" height="34" rx="12" fill="#14161F"/>
-  <rect x="1.5" y="1.5" width="224" height="34" rx="12" fill="#FACC15" stroke="#14161F" stroke-width="2.6"/>
-  <path d="M 14 6.5 L 110 6.5" stroke="#FEF9C3" stroke-width="2.5" stroke-linecap="round"/>
-
-  <g transform="translate(14, 9)">
-    <rect x="0" y="1" width="18" height="16" rx="4" fill="#FFFFFF" stroke="#14161F" stroke-width="2"/>
-    <polyline points="5,6.5 8.5,9 5,11.5" stroke="#14161F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <line x1="10.5" y1="11.5" x2="14" y2="11.5" stroke="#EA580C" stroke-width="2" stroke-linecap="round"/>
-  </g>
-
-  <text x="40" y="23" class="mono" font-size="12.5" fill="#14161F">couder-04.github.io</text>
-  <text x="204" y="23.5" class="toon" font-size="14" fill="#14161F">↗</text>
+  <rect x="4" y="4" width="212" height="32" rx="8" fill="#12141A"/>
+  <rect x="1" y="1" width="212" height="32" rx="8" fill="#E04826" stroke="#12141A" stroke-width="2"/>
+  <text x="16" y="21.5" class="mono" font-size="12" fill="#FFFFFF">couder-04.github.io</text>
+  <text x="191" y="21.5" class="mono" font-size="12.5" fill="#FFFFFF">↗</text>
 </svg>

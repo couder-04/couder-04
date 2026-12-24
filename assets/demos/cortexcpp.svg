@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d6d0c4"/></pattern>
+  </defs>
+  <style>
+    .h { font-family: 'Bricolage Grotesque','Space Grotesk',system-ui,sans-serif; font-weight: 800; }
+    .m { font-family: 'JetBrains Mono',ui-monospace,Menlo,monospace; font-weight: 600; }
+    @keyframes f { to { stroke-dashoffset: -20; } }
+    .flow { stroke-dasharray: 5 5; animation: f 1.6s linear infinite; }
+  </style>
+  <rect width="800" height="450" fill="#f4f1ea"/>
+  <rect width="800" height="450" fill="url(#g)"/>
+
+  <text x="40" y="48" class="m" font-size="12" fill="#e04826">CORTEXCPP V1 · ZERO-DEPENDENCY C++17</text>
+  <text x="40" y="80" class="h" font-size="28" fill="#12141a">Strided tensors &amp; grad-checked backprop</text>
+
+  <!-- Left C++17 Tensor Memory Block -->
+  <rect x="44" y="120" width="234" height="236" rx="12" fill="#12141a"/>
+  <rect x="40" y="116" width="234" height="236" rx="12" fill="#14161c" stroke="#12141a" stroke-width="2"/>
+  <text x="58" y="144" class="m" font-size="11" fill="#94a3b8">Tensor&lt;float&gt; // stdlib only</text>
+  <g class="m" font-size="11.5" fill="#e2e8f0">
+    <text x="58" y="174" fill="#e04826">NeuralNet</text><text x="130" y="174">net({2, 8, 1});</text>
+    <text x="58" y="200" fill="#60a5fa">Optim::Adam</text><text x="144" y="200">opt(0.03f);</text>
+    <text x="58" y="226" fill="#94a3b8">// finite-diff check</text>
+    <text x="58" y="250" fill="#34d399">|∇_ana − ∇_num| &lt; 1e-5</text>
+  </g>
+  <rect x="58" y="278" width="198" height="52" rx="8" fill="#1e222d" stroke="#384152" stroke-width="1.5"/>
+  <text x="72" y="299" class="m" font-size="10.5" fill="#cbd5e1">0 external libraries</text>
+  <text x="72" y="317" class="m" font-size="10.5" fill="#94a3b8">no Eigen · no BLAS · C++17</text>
+
+  <!-- Right Engine Architecture -->
+  <path d="M274 184 L334 184" stroke="#12141a" stroke-width="2.2" class="flow"/>
+  <path d="M274 282 L334 282" stroke="#12141a" stroke-width="2.2" class="flow"/>
+
+  <rect x="338" y="124" width="194" height="108" rx="12" fill="#12141a"/>
+  <rect x="334" y="120" width="194" height="108" rx="12" fill="#fff" stroke="#12141a" stroke-width="2"/>
+  <text x="352" y="148" class="m" font-size="11.5" fill="#e04826">FORWARD &amp; PROFILER</text>
+  <text x="352" y="174" class="m" font-size="12" fill="#12141a">MLP &amp; CNN Shapes</text>
+  <text x="352" y="196" class="m" font-size="11.5" fill="#3f4654">LinReg · LogReg</text>
+  <text x="352" y="216" class="m" font-size="11" fill="#6b7280">13 distance kernels</text>
+
+  <rect x="338" y="248" width="194" height="108" rx="12" fill="#12141a"/>
+  <rect x="334" y="244" width="194" height="108" rx="12" fill="#ece7dc" stroke="#12141a" stroke-width="2"/>
+  <text x="352" y="272" class="m" font-size="11.5" fill="#12141a">BACKPROP &amp; LOSSES</text>
+  <text x="352" y="298" class="m" font-size="12" fill="#12141a">Analytical Gradients</text>
+  <text x="352" y="320" class="m" font-size="11" fill="#0f766e">MSE · BCE · CrossEntropy</text>
+
+  <path d="M528 176 L576 176" stroke="#12141a" stroke-width="2.2" class="flow"/>
+  <path d="M528 298 L576 298" stroke="#12141a" stroke-width="2.2" class="flow"/>
+
+  <!-- 6 Optimizers Stack -->
+  <rect x="580" y="124" width="180" height="232" rx="12" fill="#12141a"/>
+  <rect x="576" y="120" width="180" height="232" rx="12" fill="#fff" stroke="#12141a" stroke-width="2"/>
+  <text x="594" y="148" class="m" font-size="11.5" fill="#12141a">6 OPTIMIZERS</text>
+  <g class="m" font-size="11.5" fill="#12141a">
+    <rect x="594" y="162" width="144" height="25" rx="5" fill="#f4f1ea" stroke="#12141a" stroke-width="1.5"/><text x="666" y="179" text-anchor="middle">SGD + Momentum</text>
+    <rect x="594" y="194" width="144" height="25" rx="5" fill="#f4f1ea" stroke="#12141a" stroke-width="1.5"/><text x="666" y="211" text-anchor="middle">Nesterov (NAG)</text>
+    <rect x="594" y="226" width="144" height="25" rx="5" fill="#f4f1ea" stroke="#12141a" stroke-width="1.5"/><text x="666" y="243" text-anchor="middle">Adagrad</text>
+    <rect x="594" y="258" width="144" height="25" rx="5" fill="#f4f1ea" stroke="#12141a" stroke-width="1.5"/><text x="666" y="275" text-anchor="middle">RMSProp</text>
+    <rect x="594" y="290" width="144" height="28" rx="5" fill="#e04826" stroke="#12141a" stroke-width="1.6"/><text x="666" y="308" text-anchor="middle" fill="#fff">Adam</text>
+  </g>
+</svg>

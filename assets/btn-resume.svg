@@ -1,19 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="172" height="42" viewBox="0 0 172 42" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="38" viewBox="0 0 148 38" fill="none">
   <style>
-    .toon { font-family: 'Arial Rounded MT Bold', 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif; font-weight: 800; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 700; }
   </style>
-  <rect x="5" y="5" width="164" height="34" rx="12" fill="#14161F"/>
-  <rect x="1.5" y="1.5" width="164" height="34" rx="12" fill="#38BDF8" stroke="#14161F" stroke-width="2.6"/>
-  <path d="M 14 6.5 L 86 6.5" stroke="#BAE6FD" stroke-width="2.5" stroke-linecap="round"/>
-
-  <g transform="translate(15, 9)">
-    <rect x="1" y="0.5" width="14" height="17" rx="3" fill="#FFFFFF" stroke="#14161F" stroke-width="2"/>
-    <line x1="4.5" y1="6" x2="11.5" y2="6" stroke="#14161F" stroke-width="2" stroke-linecap="round"/>
-    <line x1="4.5" y1="10" x2="11.5" y2="10" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
-    <line x1="4.5" y1="13.5" x2="9" y2="13.5" stroke="#14161F" stroke-width="2" stroke-linecap="round"/>
-  </g>
-
-  <text x="39" y="23.5" class="toon" font-size="13" fill="#14161F">Resume / CV</text>
-  <text x="144" y="23.5" class="toon" font-size="14" fill="#14161F">↗</text>
+  <rect x="4" y="4" width="142" height="32" rx="8" fill="#12141A"/>
+  <rect x="1" y="1" width="142" height="32" rx="8" fill="#FFFFFF" stroke="#12141A" stroke-width="2"/>
+  <text x="16" y="21.5" class="sans" font-size="12.5" fill="#12141A">Resume / CV</text>
+  <text x="121" y="21.5" class="sans" font-size="12.5" fill="#E04826">↗</text>
 </svg>
