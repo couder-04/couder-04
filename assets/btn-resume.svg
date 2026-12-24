@@ -1,26 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="164" height="36" viewBox="0 0 164 36" fill="none">
-  <defs>
-    <linearGradient id="btnPrimary" x1="0" y1="0" x2="164" y2="36" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#152747"/>
-      <stop offset="100%" stop-color="#101d36"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="42" viewBox="0 0 172 42" fill="none">
   <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; }
+    .toon { font-family: 'Arial Rounded MT Bold', 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif; font-weight: 800; }
   </style>
-  <rect width="164" height="36" rx="8" fill="url(#btnPrimary)"/>
-  <rect x="0.6" y="0.6" width="162.8" height="34.8" rx="7.4" stroke="#2d4f85" stroke-width="1.2"/>
-  <line x1="12" y1="1" x2="152" y2="1" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="5" y="5" width="164" height="34" rx="12" fill="#14161F"/>
+  <rect x="1.5" y="1.5" width="164" height="34" rx="12" fill="#38BDF8" stroke="#14161F" stroke-width="2.6"/>
+  <path d="M 14 6.5 L 86 6.5" stroke="#BAE6FD" stroke-width="2.5" stroke-linecap="round"/>
 
-  <!-- Document Icon -->
-  <g transform="translate(16, 10)" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <path d="M9 1H3.5A1.5 1.5 0 0 0 2 2.5v11A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V6L9 1Z"/>
-    <path d="M9 1v5h5"/>
-    <line x1="5" y1="9" x2="11" y2="9"/>
-    <line x1="5" y1="12" x2="9" y2="12"/>
+  <g transform="translate(15, 9)">
+    <rect x="1" y="0.5" width="14" height="17" rx="3" fill="#FFFFFF" stroke="#14161F" stroke-width="2"/>
+    <line x1="4.5" y1="6" x2="11.5" y2="6" stroke="#14161F" stroke-width="2" stroke-linecap="round"/>
+    <line x1="4.5" y1="10" x2="11.5" y2="10" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+    <line x1="4.5" y1="13.5" x2="9" y2="13.5" stroke="#14161F" stroke-width="2" stroke-linecap="round"/>
   </g>
 
-  <text x="40" y="22.5" class="sans" font-size="12.5" font-weight="600" fill="#F1F5F9">Resume / CV</text>
-  <text x="136" y="22.5" class="sans" font-size="12" fill="#60A5FA">↗</text>
+  <text x="39" y="23.5" class="toon" font-size="13" fill="#14161F">Resume / CV</text>
+  <text x="144" y="23.5" class="toon" font-size="14" fill="#14161F">↗</text>
 </svg>
