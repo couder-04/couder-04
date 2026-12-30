@@ -131,6 +131,11 @@ Another 40 pull requests are merged in private team repositories.
 
 **Tools I reach for:** Python · C++ · TypeScript · PyTorch · MuJoCo · Isaac Sim · SUMO · FastAPI · Next.js · PostGIS · ClickHouse · Docker
 
+## Writing
+
+[**Not Just Another cKlassifier**](https://thelearningcurvenjack.substack.com/p/not-just-another-cklassifier-njack) · The Learning Curve by NJACK, October 2026<br />
+Why a large language model is often overkill for picking a label, and where a decision model like Jev fits in.
+
 ## The year as a ridgeline
 
 <p align="center">
