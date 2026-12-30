@@ -15,7 +15,8 @@
   <a href="https://couder-04.github.io">Portfolio</a> ·
   <a href="https://drive.google.com/file/d/1YVgRysO-1A9xkLi3WpDnNoOQrYjPOfuO/view?usp=sharing">Resume</a> ·
   <a href="https://www.linkedin.com/in/parth-tomar-iitp">LinkedIn</a> ·
-  <a href="https://codeforces.com/profile/couder">Codeforces</a>
+  <a href="https://codeforces.com/profile/couder">Codeforces</a> ·
+  <a href="https://thelearningcurvenjack.substack.com/p/not-just-another-cklassifier-njack">Article</a>
 </p>
 
 ## Open source
@@ -132,6 +133,8 @@ Another 40 pull requests are merged in private team repositories.
 **Tools I reach for:** Python · C++ · TypeScript · PyTorch · MuJoCo · Isaac Sim · SUMO · FastAPI · Next.js · PostGIS · ClickHouse · Docker
 
 ## Writing
+
+<a href="https://thelearningcurvenjack.substack.com/p/not-just-another-cklassifier-njack"><img src="assets/what-is-jev.jpg" width="100%" alt="What is Jev? A new architecture for AI agents" /></a>
 
 [**Not Just Another cKlassifier**](https://thelearningcurvenjack.substack.com/p/not-just-another-cklassifier-njack) · The Learning Curve by NJACK, October 2026<br />
 Why a large language model is often overkill for picking a label, and where a decision model like Jev fits in.
