@@ -253,16 +253,17 @@ def ridgeline(weeks, total):
     marks = [(round(x), int(w["start"][5:7])) for (x, _), w in zip(pts, weeks)]
     marks = [m for i, m in enumerate(marks) if i == 0 or m[1] != marks[i - 1][1]]
     for i, (x, m) in enumerate(marks):
-        room = marks[i + 1][0] - x if i + 1 < len(marks) else W - x
-        if room > 18:
+        space = marks[i + 1][0] - x if i + 1 < len(marks) else W - x
+        if space > 18:
             c.text(x, base + 3, names[m - 1], "#E9F3EC")
     best = max(range(len(weeks)), key=lambda i: weeks[i]["count"])
     bx, by = round(pts[best][0]), round(base - 3 - pts[best][1])
     c.rect(bx, by - 9, 1, 10, INK)
-    c.rect(bx + 1, by - 9, 7, 4, "#E8502B")
+    room = bx + 8 < W - 3  # near the right edge the flag flies left
+    c.rect(bx + 1 if room else bx - 7, by - 9, 7, 4, "#E8502B")
     c.text(8, 7, f"{total} contributions", INK)
     c.text(8, 17, "in the last year", "#3E5C7E")
     tag = f"best week: {weeks[best]['count']}"
-    c.text(max(8, min(W - text_width(tag) - 6, bx - text_width(tag) - 4)), max(27, by - 9), tag, INK)
+    c.text(max(8, min(W - text_width(tag) - 6, bx - text_width(tag) - (4 if room else 11))), max(27, by - 9), tag, INK)
     title = f"{total} GitHub contributions in the last year, drawn as a mountain range with one point per week. The best week had {weeks[best]['count']}."
     return wrap(W, H, c.svg(), title)
