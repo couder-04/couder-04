@@ -1,87 +1,100 @@
 <p align="center">
-  <a href="https://couder-04.github.io">
-    <img src="assets/hero-banner.svg" alt="Parth Tomar · couder-04" width="100%" />
-  </a>
+  <img src="assets/desk.svg" width="100%" alt="Pixel art of a MacBook on a wooden desk on a bright mountain morning. The screen lists my merged open source pull requests, one prayer flag hangs for each of them, and a wheeled robot dog stands on the desk." />
+</p>
+
+<p align="center"><sub>The laptop lists open source projects that merged my pull requests. Every merge hangs another prayer flag. Redrawn daily.</sub></p>
+
+<h3 align="center">Second-year student at IIT Patna, building with AI, ML, deep learning and RL</h3>
+
+<p align="center">
+  <b>Open for internships</b> · previously AI/ML intern at <b>Elevatics AI</b><br />
+  <b>4th of 23 IITs</b>, Inter IIT Tech Meet 15.0 · <b>2nd prize</b>, TechQuest '26
 </p>
 
 <p align="center">
-  <a href="https://couder-04.github.io"><img src="assets/btn-portfolio.svg" alt="Portfolio · couder-04.github.io" height="36" /></a>&nbsp;
-  <a href="https://drive.google.com/file/d/1YVgRysO-1A9xkLi3WpDnNoOQrYjPOfuO/view?usp=sharing"><img src="assets/btn-resume.svg" alt="Resume / CV" height="36" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/parth-tomar-iitp"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="36" /></a>&nbsp;
-  <a href="https://codeforces.com/profile/couder"><img src="assets/btn-codeforces.svg" alt="Codeforces" height="36" /></a>&nbsp;
-  <a href="https://open-vsx.org/extension/YAP/reporelic"><img src="assets/btn-openvsx.svg" alt="Open VSX · RepoRelic" height="36" /></a>
+  <a href="https://couder-04.github.io">Portfolio</a> ·
+  <a href="https://drive.google.com/file/d/1YVgRysO-1A9xkLi3WpDnNoOQrYjPOfuO/view?usp=sharing">Resume</a> ·
+  <a href="https://www.linkedin.com/in/parth-tomar-iitp">LinkedIn</a> ·
+  <a href="https://codeforces.com/profile/couder">Codeforces</a>
 </p>
 
-CS undergrad at **IIT Patna (`'29`)** and former AI/ML Intern at **Elevatics AI**. I train real-time robot policies and computer vision pipelines, and build the runtimes underneath from scratch — stdlib-only C++17 neural engines, custom 32-bit ISA assemblers, and multimodal evaluation harnesses.
+## Open source
 
-<img src="assets/sec-motion.svg" alt="01 // Systems In Motion" width="100%" />
+<!-- oss:start -->
+**13 pull requests merged** in 8 projects, 6 in review.
+
+| Organisation / project | Stars | Pull requests |
+| :--- | ---: | :--- |
+| mnemosyne-oss / [**mnemosyne**](https://github.com/mnemosyne-oss/mnemosyne) | 3.9k | [#1592](https://github.com/mnemosyne-oss/mnemosyne/pull/1592) fix(federation): refuse the handshake when MNEMOSYNE_FLEET_ROOT is unreadable (#1540) |
+| doobidoo / [**mcp-memory-service**](https://github.com/doobidoo/mcp-memory-service) | 2.2k | [#2413](https://github.com/doobidoo/mcp-memory-service/pull/2413) fix(storage): match tags without letter case in every delete path (#2399)<br />[#2482](https://github.com/doobidoo/mcp-memory-service/pull/2482) fix(graph): read tried remedies first and skip superseded ones (#2405) |
+| open-edge-platform / [**geti**](https://github.com/open-edge-platform/geti) | 1.4k | [#8186](https://github.com/open-edge-platform/geti/pull/8186) fix: read COCO annotation files as UTF-8 |
+| syswonder / [**robonix**](https://github.com/syswonder/robonix) | 448 | [#504](https://github.com/syswonder/robonix/pull/504) fix(minecraft-bot): run the provider tests on Python 3.10<br />[#503](https://github.com/syswonder/robonix/pull/503) fix(robonix-api): send unary gRPC timeouts as call deadlines |
+| traceopt-ai / [**traceml**](https://github.com/traceopt-ai/traceml) | 191 | [#765](https://github.com/traceopt-ai/traceml/pull/765) Support requesting a summary through a specific step (#646) |
+| anurag3407 / [**career-pilot**](https://github.com/anurag3407/career-pilot) | 137 | [#968](https://github.com/anurag3407/career-pilot/pull/968) docs: add comprehensive AI architecture and prompt engineering guide |
+| TheAdaply / [**nemo**](https://github.com/TheAdaply/nemo) | 4 | [#44](https://github.com/TheAdaply/nemo/pull/44) docs: Supermemory source audit, decline code adaptation (#40) |
+| wncc / [**ModelShrinker**](https://github.com/wncc/Hello-FOSS-26_ModelShrinker) | 2 | [#38](https://github.com/wncc/Hello-FOSS-26_ModelShrinker/pull/38) Add shrinker.summary(model): per-layer table with prunability<br />[#43](https://github.com/wncc/Hello-FOSS-26_ModelShrinker/pull/43) Fix compress_to_target over-compressing when the target falls before the first grid point<br />[#41](https://github.com/wncc/Hello-FOSS-26_ModelShrinker/pull/41) Fix pruning crash on BatchNorm with affine=False and track_running_stats=False<br />[#39](https://github.com/wncc/Hello-FOSS-26_ModelShrinker/pull/39) Fix compare() reporting 0 params and 0 MFLOPs for quantized models |
+
+<details>
+<summary><b>In review (6)</b></summary>
+
+| Organisation / project | Stars | Pull requests |
+| :--- | ---: | :--- |
+| microsoft / [**apm**](https://github.com/microsoft/apm) | 4.7k | [#8027](https://github.com/microsoft/apm/pull/8027) fix(install): report the apm.yml update only after policy allows it |
+| waybarrios / [**vllm-mlx**](https://github.com/waybarrios/vllm-mlx) | 1.7k | [#902](https://github.com/waybarrios/vllm-mlx/pull/902) Stream SpecPrefill responses instead of buffering them (#901) |
+| tesseract-robotics / [**tesseract**](https://github.com/tesseract-robotics/tesseract) | 413 | [#1470](https://github.com/tesseract-robotics/tesseract/pull/1470) FCL: report octree and mesh contacts in the order of the links |
+| TheAdaply / [**nemo**](https://github.com/TheAdaply/nemo) | 4 | [#45](https://github.com/TheAdaply/nemo/pull/45) docs: Company Brain policy audit, re-specify three contracts and port no code (#41)<br />[#43](https://github.com/TheAdaply/nemo/pull/43) feat: canonical source IDs, revisions and explicit metadata (#3) |
+| Senthi1Kumar / [**nova_ai**](https://github.com/Senthi1Kumar/nova_ai) | 2 | [#1](https://github.com/Senthi1Kumar/nova_ai/pull/1) Add DriveAuth module for in car payment pipeline and refactor orchestrator for Trust and Risk separation |
+
+</details>
+<!-- oss:end -->
+
+Another 40 pull requests are merged in private team repositories.
+
+## Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/couder-04/DHAV-Hy"><img src="assets/demos/dhav-hy.gif" alt="DHAV-Hy blind high-speed locomotion" width="100%" /></a>
-      <sub><b><a href="https://github.com/couder-04/DHAV-Hy">DHAV-Hy</a></b> · blind 50 Hz 4-expert gallop + CBF (<b>4th / 23 IITs</b>, Inter IIT 15.0 · 8.2 m/s · 7.1 ms Pi 4)</sub>
+      <a href="https://github.com/couder-04/DHAV-Hy"><img src="assets/demos/dhav-hy.gif" alt="DHAV-Hy sprinting in simulation" width="100%" /></a>
+      <br /><b><a href="https://github.com/couder-04/DHAV-Hy">DHAV-Hy</a></b><br />
+      A wheeled robot dog that gallops without cameras. Four PPO experts in one 50 Hz policy, 7.1 ms per step on a Raspberry Pi 4.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/couder-04/CortexCPP"><img src="assets/demos/cortexcpp.svg" alt="CortexCPP v1 architecture" width="100%" /></a>
-      <sub><b><a href="https://github.com/couder-04/CortexCPP">CortexCPP v1</a></b> · zero-dependency C++17 ML/DL runtime, 6 optimizers &amp; finite-diff verified backprop</sub>
+      <a href="https://github.com/couder-04/CrossSight"><img src="assets/demos/crosssight.jpg" alt="CrossSight control-room dashboard" width="100%" /></a>
+      <br /><b><a href="https://github.com/couder-04/CrossSight">CrossSight</a></b> (<a href="https://crosssight.vercel.app/">live</a>)<br />
+      Reads Indian number plates across a camera network and rebuilds each vehicle's route on a city map.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/couder-04/CrossFlow"><img src="assets/demos/xtraflow.gif" alt="CrossFlow / XtraFlow SUMO benchmark" width="100%" /></a>
-      <sub><b><a href="https://github.com/couder-04/CrossFlow">CrossFlow &amp; XtraFlow</a></b> · SUMO + PPO signal control (<b>-11.8% fuel</b>) &amp; 92.7%-char CCT Indian PlateOCR</sub>
+      <a href="https://github.com/couder-04/CortexCPP"><img src="assets/demos/cortexcpp.svg" alt="CortexCPP architecture" width="100%" /></a>
+      <br /><b><a href="https://github.com/couder-04/CortexCPP">CortexCPP</a></b><br />
+      Machine learning from scratch in C++17 with no dependencies. Backprop is checked against finite differences.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/couder-04/CrossSight"><img src="assets/demos/crosssight.jpg" alt="CrossSight GIS operator wall" width="100%" /></a>
-      <sub><b><a href="https://github.com/couder-04/CrossSight">CrossSight</a></b> · multi-camera Indian ANPR trajectories &amp; PostGIS / ClickHouse control wall</sub>
+      <a href="https://github.com/couder-04/CrossFlow"><img src="assets/demos/xtraflow.gif" alt="Fixed signals beside adaptive signals in SUMO" width="100%" /></a>
+      <br /><b><a href="https://github.com/couder-04/CrossFlow">CrossFlow</a></b><br />
+      Traffic signals that weigh fuel burned at the junction: 11.8% less than tuned fixed timing in SUMO.
     </td>
   </tr>
 </table>
 
-<img src="assets/sec-builds.svg" alt="02 // Selected Work" width="100%" />
+| Also built | What it does |
+| :--- | :--- |
+| [**UNIHELP**](https://github.com/couder-04/UNIHELP) | One agent for seven campus services. 60% fewer tokens and 80% lower latency than its first version. |
+| [**RepoRelic**](https://github.com/couder-04/RepoRelic) | VS Code extension that maps a Python repo, writes tests and explains the failures. On the [Marketplace](https://marketplace.visualstudio.com/items?itemName=YAPrepo.reporelic) and [Open VSX](https://open-vsx.org/extension/YAP/reporelic). |
+| [**circuit-vault**](https://github.com/couder-04/circuit-vault) | Version control for single circuits inside a Logisim file. |
+| [**truthvis**](https://github.com/couder-04/truthvis) | Generates visual questions with provable answers, then tests vision-language models on them. |
+| [**NeuralAuth**](https://github.com/couder-04/NeuralAuth) | Scores transaction risk with a multi-task network and explains every decision. |
+| [**AMU_EMU**](https://github.com/couder-04/AMU_EMU) | Assembler and emulator for a custom 32-bit processor, in plain C++11. |
+| [**VisionBench**](https://github.com/couder-04/VisionBench) | Six image classifiers on one task, from logistic regression to ViT. |
 
-| System | Focus & Outcome | Stack |
-| :--- | :--- | :--- |
-| **[DHAV-Hy](https://github.com/couder-04/DHAV-Hy)** | Blind 50 Hz 16-joint wheeled-quadruped locomotion · **4th / 23 IITs** (Inter IIT 15.0) | `PPO` `MuJoCo` `TorchScript` `Pi 4 HIL` |
-| **[UNIHELP](https://github.com/couder-04/UNIHELP)** | 7-service A2A campus agent mesh (`$4/day` @ 3K users) · **2nd Prize, TechQuest '26** | `A2A` `RBAC` `Prompt Cache` `Python` |
-| **[CortexCPP](https://github.com/couder-04/CortexCPP)** | Zero-dependency C++17 ML & neural network runtime (**v1 released**) | `C++17` `Tensors` `6 Optimizers` |
-| **[CrossFlow](https://github.com/couder-04/CrossFlow)** · **[CrossSight](https://github.com/couder-04/CrossSight)** | PPO SUMO adaptive signals (**-11.8% fuel**) + 92.7% CCT PlateOCR & PostGIS | `YOLO` `CCT` `SUMO` `PostGIS` |
-| **[RepoRelic](https://github.com/couder-04/RepoRelic)** | Static AST knowledge graphs, auto-testing & failure RCA (**VS Code + Open VSX**) | `TypeScript` `Python AST` `LLMs` |
-| **[circuit-vault](https://github.com/couder-04/circuit-vault)** | Cross-platform Logisim `.circ` per-subcircuit version control & Claude synthesis | `Python` `XML AST` `Claude AI` |
-| **[VisionBench](https://github.com/couder-04/VisionBench)** | 6-paradigm benchmark (LogReg → Custom 1M CNN → ViT-Base/16) on 25,000 images | `PyTorch` `ViT` `EfficientNet` |
-| **[truthvis](https://github.com/couder-04/truthvis)** | Dual-verified programmatic scene-graph harness with blind controls for VLMs | `PyTorch` `VLMs` `Scene Graphs` |
-| **[AMU_EMU](https://github.com/couder-04/AMU_EMU)** | Zero-dependency two-pass assembler & cycle-tracing emulator for a 32-bit ISA | `C++11` `Custom ISA` |
-| **[NeuralAuth](https://github.com/couder-04/NeuralAuth)** | 4-head multi-task transaction risk & behavioral biometrics with per-event XAI | `PyTorch` `Multi-Task DL` `XAI` |
+**Tools I reach for:** Python · C++ · TypeScript · PyTorch · MuJoCo · Isaac Sim · SUMO · FastAPI · Next.js · PostGIS · ClickHouse · Docker
 
-<p>
-  <sub><b>Lab &amp; experiments →</b></sub><br />
-  <a href="https://github.com/couder-04/NeuroSketch"><img src="https://img.shields.io/badge/NeuroSketch-NumPy_MNIST-F4F1EA?style=flat-square&labelColor=12141A" alt="NeuroSketch" /></a>
-  <a href="https://github.com/couder-04/Hello-FOSS-26_ModelShrinker"><img src="https://img.shields.io/badge/ModelShrinker-Prune_+_Quant-F4F1EA?style=flat-square&labelColor=12141A" alt="ModelShrinker" /></a>
-  <a href="https://github.com/couder-04/nemo"><img src="https://img.shields.io/badge/nemo-Agent_Memory-F4F1EA?style=flat-square&labelColor=12141A" alt="nemo" /></a>
-  <a href="https://github.com/couder-04/Mono3DBench"><img src="https://img.shields.io/badge/Mono3DBench-3D_Cuboids-F4F1EA?style=flat-square&labelColor=12141A" alt="Mono3DBench" /></a>
-  <a href="https://github.com/couder-04/mario-game"><img src="https://img.shields.io/badge/mario--game-Neuroevolution-F4F1EA?style=flat-square&labelColor=12141A" alt="mario-game" /></a>
-  <a href="https://github.com/couder-04/GeoVision"><img src="https://img.shields.io/badge/GeoVision-Satellite_CV-F4F1EA?style=flat-square&labelColor=12141A" alt="GeoVision" /></a>
-  <a href="https://couder-04.github.io#lab"><img src="https://img.shields.io/badge/interactive_portfolio_→-couder--04.github.io-E04826?style=flat-square&labelColor=12141A" alt="All projects" /></a>
+## The year as a ridgeline
+
+<p align="center">
+  <img src="assets/ridgeline.svg" width="100%" alt="My GitHub contributions over the last year drawn as a mountain range, one point per week" />
 </p>
 
-<img src="assets/sec-stack.svg" alt="03 // Stack & Activity" width="100%" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Cts%2Cpostgres%2Csqlite%2Cpytorch%2Copencv%2Csklearn%2Cfastapi%2Cnextjs%2Cvscode%2Cdocker%2Clinux%2Cgit&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Cts%2Cpostgres%2Csqlite%2Cpytorch%2Copencv%2Csklearn%2Cfastapi%2Cnextjs%2Cvscode%2Cdocker%2Clinux%2Cgit&theme=light" />
-  <img alt="stack icons" src="https://skillicons.dev/icons?i=py,cpp,ts,postgres,sqlite,pytorch,opencv,sklearn,fastapi,nextjs,vscode,docker,linux,git&theme=dark" />
-</picture>
-
-<br />
-
-<sub><b>Recently pushed</b> (auto-updated)</sub>
-<!-- recent:start -->
-<p><a href="https://github.com/couder-04/couder-04.github.io"><img src="https://img.shields.io/badge/couder--04.github.io-JavaScript-E04826?style=flat-square&labelColor=12141A" alt="couder-04.github.io" /></a> <a href="https://github.com/couder-04/DHAV-Hy"><img src="https://img.shields.io/badge/DHAV--Hy-Python-F4F1EA?style=flat-square&labelColor=12141A" alt="DHAV-Hy" /></a> <a href="https://github.com/couder-04/truthvis"><img src="https://img.shields.io/badge/truthvis-Python-F4F1EA?style=flat-square&labelColor=12141A" alt="truthvis" /></a> <a href="https://github.com/couder-04/CortexCPP"><img src="https://img.shields.io/badge/CortexCPP-C%2B%2B-E04826?style=flat-square&labelColor=12141A" alt="CortexCPP" /></a> <a href="https://github.com/couder-04/CrossFlow"><img src="https://img.shields.io/badge/CrossFlow-Python-F4F1EA?style=flat-square&labelColor=12141A" alt="CrossFlow" /></a></p>
-<!-- recent:end -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/couder-04/couder-04/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/couder-04/couder-04/output/snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/couder-04/couder-04/output/snake.svg" width="100%" />
-</picture>
+<p align="center"><sub>Both drawings are generated from the GitHub API by <a href="scripts/update_profile.py">a script in this repo</a>, one pixel at a time.</sub></p>

@@ -1,0 +1,455 @@
+{
+ "updated": "2026-12-30",
+ "merged_count": 13,
+ "open_count": 6,
+ "contributions": 465,
+ "weeks": [
+  {
+   "start": "2025-12-28",
+   "count": 0
+  },
+  {
+   "start": "2026-01-04",
+   "count": 0
+  },
+  {
+   "start": "2026-01-11",
+   "count": 0
+  },
+  {
+   "start": "2026-01-18",
+   "count": 0
+  },
+  {
+   "start": "2026-01-25",
+   "count": 0
+  },
+  {
+   "start": "2026-02-01",
+   "count": 0
+  },
+  {
+   "start": "2026-02-08",
+   "count": 0
+  },
+  {
+   "start": "2026-02-15",
+   "count": 0
+  },
+  {
+   "start": "2026-02-22",
+   "count": 0
+  },
+  {
+   "start": "2026-03-01",
+   "count": 0
+  },
+  {
+   "start": "2026-03-08",
+   "count": 0
+  },
+  {
+   "start": "2026-03-15",
+   "count": 0
+  },
+  {
+   "start": "2026-03-22",
+   "count": 0
+  },
+  {
+   "start": "2026-03-29",
+   "count": 7
+  },
+  {
+   "start": "2026-04-05",
+   "count": 0
+  },
+  {
+   "start": "2026-04-12",
+   "count": 0
+  },
+  {
+   "start": "2026-04-19",
+   "count": 0
+  },
+  {
+   "start": "2026-04-26",
+   "count": 0
+  },
+  {
+   "start": "2026-05-03",
+   "count": 0
+  },
+  {
+   "start": "2026-05-10",
+   "count": 16
+  },
+  {
+   "start": "2026-05-17",
+   "count": 11
+  },
+  {
+   "start": "2026-05-24",
+   "count": 17
+  },
+  {
+   "start": "2026-05-31",
+   "count": 26
+  },
+  {
+   "start": "2026-06-07",
+   "count": 0
+  },
+  {
+   "start": "2026-06-14",
+   "count": 3
+  },
+  {
+   "start": "2026-06-21",
+   "count": 20
+  },
+  {
+   "start": "2026-06-28",
+   "count": 5
+  },
+  {
+   "start": "2026-07-05",
+   "count": 16
+  },
+  {
+   "start": "2026-07-12",
+   "count": 19
+  },
+  {
+   "start": "2026-07-19",
+   "count": 28
+  },
+  {
+   "start": "2026-07-26",
+   "count": 3
+  },
+  {
+   "start": "2026-08-02",
+   "count": 1
+  },
+  {
+   "start": "2026-08-09",
+   "count": 11
+  },
+  {
+   "start": "2026-08-16",
+   "count": 23
+  },
+  {
+   "start": "2026-08-23",
+   "count": 3
+  },
+  {
+   "start": "2026-08-30",
+   "count": 5
+  },
+  {
+   "start": "2026-09-06",
+   "count": 0
+  },
+  {
+   "start": "2026-09-13",
+   "count": 45
+  },
+  {
+   "start": "2026-09-20",
+   "count": 5
+  },
+  {
+   "start": "2026-09-27",
+   "count": 49
+  },
+  {
+   "start": "2026-10-04",
+   "count": 56
+  },
+  {
+   "start": "2026-10-11",
+   "count": 0
+  },
+  {
+   "start": "2026-10-18",
+   "count": 4
+  },
+  {
+   "start": "2026-10-25",
+   "count": 0
+  },
+  {
+   "start": "2026-11-01",
+   "count": 0
+  },
+  {
+   "start": "2026-11-08",
+   "count": 17
+  },
+  {
+   "start": "2026-11-15",
+   "count": 3
+  },
+  {
+   "start": "2026-11-22",
+   "count": 2
+  },
+  {
+   "start": "2026-11-29",
+   "count": 4
+  },
+  {
+   "start": "2026-12-06",
+   "count": 3
+  },
+  {
+   "start": "2026-12-13",
+   "count": 5
+  },
+  {
+   "start": "2026-12-20",
+   "count": 48
+  },
+  {
+   "start": "2026-12-27",
+   "count": 10
+  }
+ ],
+ "merged": [
+  {
+   "repo": "mnemosyne-oss/mnemosyne",
+   "org": "mnemosyne-oss",
+   "name": "mnemosyne",
+   "avatar": "https://avatars.githubusercontent.com/u/297304183?v=4",
+   "stars": 3878,
+   "prs": [
+    {
+     "number": 1592,
+     "title": "fix(federation): refuse the handshake when MNEMOSYNE_FLEET_ROOT is unreadable (#1540)",
+     "url": "https://github.com/mnemosyne-oss/mnemosyne/pull/1592",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "repo": "doobidoo/mcp-memory-service",
+   "org": "doobidoo",
+   "name": "mcp-memory-service",
+   "avatar": "https://avatars.githubusercontent.com/u/5000709?v=4",
+   "stars": 2247,
+   "prs": [
+    {
+     "number": 2413,
+     "title": "fix(storage): match tags without letter case in every delete path (#2399)",
+     "url": "https://github.com/doobidoo/mcp-memory-service/pull/2413",
+     "date": "2026-12-29"
+    },
+    {
+     "number": 2482,
+     "title": "fix(graph): read tried remedies first and skip superseded ones (#2405)",
+     "url": "https://github.com/doobidoo/mcp-memory-service/pull/2482",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "repo": "open-edge-platform/geti",
+   "org": "open-edge-platform",
+   "name": "geti",
+   "avatar": "https://avatars.githubusercontent.com/u/198827667?v=4",
+   "stars": 1396,
+   "prs": [
+    {
+     "number": 8186,
+     "title": "fix: read COCO annotation files as UTF-8",
+     "url": "https://github.com/open-edge-platform/geti/pull/8186",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "repo": "syswonder/robonix",
+   "org": "syswonder",
+   "name": "robonix",
+   "avatar": "https://avatars.githubusercontent.com/u/122729096?v=4",
+   "stars": 448,
+   "prs": [
+    {
+     "number": 504,
+     "title": "fix(minecraft-bot): run the provider tests on Python 3.10",
+     "url": "https://github.com/syswonder/robonix/pull/504",
+     "date": "2026-12-26"
+    },
+    {
+     "number": 503,
+     "title": "fix(robonix-api): send unary gRPC timeouts as call deadlines",
+     "url": "https://github.com/syswonder/robonix/pull/503",
+     "date": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "repo": "traceopt-ai/traceml",
+   "org": "traceopt-ai",
+   "name": "traceml",
+   "avatar": "https://avatars.githubusercontent.com/u/226997947?v=4",
+   "stars": 191,
+   "prs": [
+    {
+     "number": 765,
+     "title": "Support requesting a summary through a specific step (#646)",
+     "url": "https://github.com/traceopt-ai/traceml/pull/765",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "repo": "anurag3407/career-pilot",
+   "org": "anurag3407",
+   "name": "career-pilot",
+   "avatar": "https://avatars.githubusercontent.com/u/193308643?v=4",
+   "stars": 137,
+   "prs": [
+    {
+     "number": 968,
+     "title": "docs: add comprehensive AI architecture and prompt engineering guide",
+     "url": "https://github.com/anurag3407/career-pilot/pull/968",
+     "date": "2026-05-19"
+    }
+   ]
+  },
+  {
+   "repo": "TheAdaply/nemo",
+   "org": "TheAdaply",
+   "name": "nemo",
+   "avatar": "https://avatars.githubusercontent.com/u/297577903?v=4",
+   "stars": 4,
+   "prs": [
+    {
+     "number": 44,
+     "title": "docs: Supermemory source audit, decline code adaptation (#40)",
+     "url": "https://github.com/TheAdaply/nemo/pull/44",
+     "date": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "repo": "wncc/Hello-FOSS-26_ModelShrinker",
+   "org": "wncc",
+   "name": "ModelShrinker",
+   "avatar": "https://avatars.githubusercontent.com/u/1572992?v=4",
+   "stars": 2,
+   "prs": [
+    {
+     "number": 38,
+     "title": "Add shrinker.summary(model): per-layer table with prunability",
+     "url": "https://github.com/wncc/Hello-FOSS-26_ModelShrinker/pull/38",
+     "date": "2026-11-25"
+    },
+    {
+     "number": 43,
+     "title": "Fix compress_to_target over-compressing when the target falls before the first grid point",
+     "url": "https://github.com/wncc/Hello-FOSS-26_ModelShrinker/pull/43",
+     "date": "2026-11-24"
+    },
+    {
+     "number": 41,
+     "title": "Fix pruning crash on BatchNorm with affine=False and track_running_stats=False",
+     "url": "https://github.com/wncc/Hello-FOSS-26_ModelShrinker/pull/41",
+     "date": "2026-11-24"
+    },
+    {
+     "number": 39,
+     "title": "Fix compare() reporting 0 params and 0 MFLOPs for quantized models",
+     "url": "https://github.com/wncc/Hello-FOSS-26_ModelShrinker/pull/39",
+     "date": "2026-11-24"
+    }
+   ]
+  }
+ ],
+ "open": [
+  {
+   "repo": "microsoft/apm",
+   "org": "microsoft",
+   "name": "apm",
+   "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
+   "stars": 4681,
+   "prs": [
+    {
+     "number": 8027,
+     "title": "fix(install): report the apm.yml update only after policy allows it",
+     "url": "https://github.com/microsoft/apm/pull/8027",
+     "date": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "repo": "waybarrios/vllm-mlx",
+   "org": "waybarrios",
+   "name": "vllm-mlx",
+   "avatar": "https://avatars.githubusercontent.com/u/6794828?v=4",
+   "stars": 1693,
+   "prs": [
+    {
+     "number": 902,
+     "title": "Stream SpecPrefill responses instead of buffering them (#901)",
+     "url": "https://github.com/waybarrios/vllm-mlx/pull/902",
+     "date": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "repo": "tesseract-robotics/tesseract",
+   "org": "tesseract-robotics",
+   "name": "tesseract",
+   "avatar": "https://avatars.githubusercontent.com/u/92618405?v=4",
+   "stars": 413,
+   "prs": [
+    {
+     "number": 1470,
+     "title": "FCL: report octree and mesh contacts in the order of the links",
+     "url": "https://github.com/tesseract-robotics/tesseract/pull/1470",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "repo": "TheAdaply/nemo",
+   "org": "TheAdaply",
+   "name": "nemo",
+   "avatar": "https://avatars.githubusercontent.com/u/297577903?v=4",
+   "stars": 4,
+   "prs": [
+    {
+     "number": 45,
+     "title": "docs: Company Brain policy audit, re-specify three contracts and port no code (#41)",
+     "url": "https://github.com/TheAdaply/nemo/pull/45",
+     "date": "2026-11-13"
+    },
+    {
+     "number": 43,
+     "title": "feat: canonical source IDs, revisions and explicit metadata (#3)",
+     "url": "https://github.com/TheAdaply/nemo/pull/43",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "repo": "Senthi1Kumar/nova_ai",
+   "org": "Senthi1Kumar",
+   "name": "nova_ai",
+   "avatar": "https://avatars.githubusercontent.com/u/89689985?v=4",
+   "stars": 2,
+   "prs": [
+    {
+     "number": 1,
+     "title": "Add DriveAuth module for in car payment pipeline and refactor orchestrator for Trust and Risk separation",
+     "url": "https://github.com/Senthi1Kumar/nova_ai/pull/1",
+     "date": "2026-07-09"
+    }
+   ]
+  }
+ ]
+}
