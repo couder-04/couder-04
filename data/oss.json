@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "merged_count": 13,
  "open_count": 6,
- "contributions": 521,
+ "contributions": 525,
  "weeks": [
   {
    "start": "2025-12-28",
@@ -214,7 +214,7 @@
   },
   {
    "start": "2026-12-27",
-   "count": 96
+   "count": 100
   }
  ],
  "merged": [
@@ -223,7 +223,7 @@
    "org": "mnemosyne-oss",
    "name": "mnemosyne",
    "avatar": "https://avatars.githubusercontent.com/u/297304183?v=4",
-   "stars": 3880,
+   "stars": 3885,
    "prs": [
     {
      "number": 1592,
@@ -238,7 +238,7 @@
    "org": "doobidoo",
    "name": "mcp-memory-service",
    "avatar": "https://avatars.githubusercontent.com/u/5000709?v=4",
-   "stars": 2249,
+   "stars": 2252,
    "prs": [
     {
      "number": 2413,
@@ -259,7 +259,7 @@
    "org": "open-edge-platform",
    "name": "geti",
    "avatar": "https://avatars.githubusercontent.com/u/198827667?v=4",
-   "stars": 1397,
+   "stars": 1401,
    "prs": [
     {
      "number": 8186,
@@ -274,7 +274,7 @@
    "org": "syswonder",
    "name": "robonix",
    "avatar": "https://avatars.githubusercontent.com/u/122729096?v=4",
-   "stars": 448,
+   "stars": 449,
    "prs": [
     {
      "number": 504,
@@ -310,7 +310,7 @@
    "org": "anurag3407",
    "name": "career-pilot",
    "avatar": "https://avatars.githubusercontent.com/u/193308643?v=4",
-   "stars": 137,
+   "stars": 138,
    "prs": [
     {
      "number": 968,
@@ -375,7 +375,7 @@
    "org": "microsoft",
    "name": "apm",
    "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-   "stars": 4683,
+   "stars": 4691,
    "prs": [
     {
      "number": 8027,
