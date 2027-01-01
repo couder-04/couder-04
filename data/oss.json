@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "merged_count": 13,
  "open_count": 6,
  "contributions": 525,
@@ -223,7 +223,7 @@
    "org": "mnemosyne-oss",
    "name": "mnemosyne",
    "avatar": "https://avatars.githubusercontent.com/u/297304183?v=4",
-   "stars": 3885,
+   "stars": 3887,
    "prs": [
     {
      "number": 1592,
@@ -238,7 +238,7 @@
    "org": "doobidoo",
    "name": "mcp-memory-service",
    "avatar": "https://avatars.githubusercontent.com/u/5000709?v=4",
-   "stars": 2252,
+   "stars": 2256,
    "prs": [
     {
      "number": 2413,
@@ -259,7 +259,7 @@
    "org": "open-edge-platform",
    "name": "geti",
    "avatar": "https://avatars.githubusercontent.com/u/198827667?v=4",
-   "stars": 1401,
+   "stars": 1406,
    "prs": [
     {
      "number": 8186,
@@ -375,7 +375,7 @@
    "org": "microsoft",
    "name": "apm",
    "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-   "stars": 4691,
+   "stars": 4695,
    "prs": [
     {
      "number": 8027,
@@ -390,7 +390,7 @@
    "org": "waybarrios",
    "name": "vllm-mlx",
    "avatar": "https://avatars.githubusercontent.com/u/6794828?v=4",
-   "stars": 1694,
+   "stars": 1695,
    "prs": [
     {
      "number": 902,
