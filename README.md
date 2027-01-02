@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://couder-04.github.io">Portfolio</a> ·
-  <a href="https://drive.google.com/file/d/1YVgRysO-1A9xkLi3WpDnNoOQrYjPOfuO/view?usp=sharing">Resume</a> ·
+  <a href="https://drive.google.com/file/d/1bXe4ZxXjUenHa0Rnj9afMo0Vzhn-cTGn/view?usp=sharing">Resume</a> ·
   <a href="https://www.linkedin.com/in/parth-tomar-iitp">LinkedIn</a> ·
   <a href="https://codeforces.com/profile/couder">Codeforces</a> ·
   <a href="https://thelearningcurvenjack.substack.com/p/not-just-another-cklassifier-njack">Article</a>
